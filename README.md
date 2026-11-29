@@ -1,3 +1,21 @@
+# WrestleWire Photo Features — Released 29 November 2026
+
+**Twenty NEW original editorial stories** are available in `/photo-stories/`, with **20 different real Wikimedia Commons photographs** (nine WWE and eleven AEW historical/analysis features).
+
+- License audit: 6 CC0, 4 CC BY 2.0, 3 CC BY 4.0, 4 CC BY-SA 2.0, and 3 CC BY-SA 4.0. Each page includes the actual photographer, the source file page and its license link, including CSS crop disclosure.
+- No WWE/AEW promotional photo was reused solely on the basis of writing "Courtesy WWE/AEW": attribution by itself is not copyright permission.
+- One photo per new article; images depict the named performer or specific archived event, and are never presented as a photo from a different event.
+- Homepage displays eight photo-led features and an All 20 link, with five more preview cards in each WWE/AEW hub.
+- Existing site preserved: 130 article URLs including new stories, 349 wrestler profile entries and 497 indexable sitemap URLs at initial publication.
+- The free GitHub Actions photo-publishing workflow verifies all 20 records and page links, runs all tests and writes the 20 pages, photo rights registry, category hubs, homepage and sitemap.
+- Publication proof: https://github.com/yuvraajsingh1155-cloud/wrestlewire-site/actions/runs/46219195454 (37 tests passed).
+- New paid subscriptions and asset purchases: **₹0**. Actual Cloudflare deployment still needs to be confirmed against the live route after every build.
+- Note: these newly published articles cover historical WWE and AEW events; they are not today's breaking news.
+
+Photo rights: [Full registry](data/photo-rights.json) · [Publisher](scripts/publish_photo_features.py) · [WWE features](data/photo-features-wwe-2026-11-29.json) · [AEW features](data/photo-features-aew-2026-11-29.json).
+
+---
+
 # WrestleWire Global — Current Release (26 November 2026)
 
 **Live website:** https://wrestlewire-site.yuvraajsingh1155.workers.dev/
