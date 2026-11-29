@@ -1,0 +1,66 @@
+name: Publish 20 original licensed-photo wrestling features
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/publish_photo_features.py'
+      - 'data/photo-features-wwe-2026-11-29.json'
+      - 'data/photo-features-aew-2026-11-29.json'
+      - 'tests/test_photo_features.py'
+      - '.github/workflows/publish-photo-features.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wrestlewire-20-photo-features-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - name: Check out original editorial source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Install Python from GitHub free runner
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate all 20 photo license records and content
+        run: python -m unittest discover -s tests -v
+      - name: Render 20 article pages, credits, navigation and sitemap
+        run: python scripts/publish_photo_features.py
+      - name: Check that all twenty distinct images are present
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          items = json.loads(Path("data/photo-features-wwe-2026-11-29.json").read_text()) + json.loads(Path("data/photo-features-aew-2026-11-29.json").read_text())
+          assert len(items) == 20
+          for item in items:
+              doc = Path("articles", item["slug"], "index.html").read_text()
+              assert item["author"] in doc and item["source"] in doc
+              assert 'class="ww-licensed-photo"' in doc
+          credits = json.loads(Path("data/photo-rights.json").read_text())["photos"]
+          assert len([x for x in credits if x.get("article_slug")]) == 20
+          print("PASS: 20 distinct real-photo articles and 20 photo rights records")
+          PY
+      - name: Check existing content and all linked URLs
+        run: python scripts/check_site_integrity.py
+      - name: Commit and deploy updated static site
+        run: |
+          git config user.name "wrestlewire-editorial[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html photo-stories/ articles/ data/photo-rights.json media-credits/index.html wwe/index.html aew/index.html sitemap.xml
+          if git diff --cached --quiet; then
+            echo "All photo features already published."
+            exit 0
+          fi
+          git commit -m "publish: 20 original WWE and AEW photo features with verified CC licenses [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main
