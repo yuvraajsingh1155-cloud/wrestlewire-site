@@ -64,24 +64,35 @@ def organization_ld() -> str:
     return '<script type="application/ld+json">' + json.dumps(object_, separators=(",", ":")) + "</script>\n"
 
 
-def brand_bar() -> str:
+def brand_bar(hindi: bool = False) -> str:
+    """Keep the exact chosen emblem, but route its toolbar within the chosen language."""
+    prefix = "/hi" if hindi else ""
+    home = prefix + "/"
+    tag = "रिंग के पार" if hindi else "BEYOND THE BELL"
+    nav_label = "WrestleWire के पेज" if hindi else "WrestleWire quick links"
+    links = (
+        (home, "होम" if hindi else "Home"),
+        (prefix + "/latest/", "ताज़ा अपडेट" if hindi else "Latest"),
+        (prefix + "/wrestlers/", "रेसलर्स" if hindi else "Wrestlers"),
+        (prefix + "/search/", "खोजें" if hindi else "Search"),
+    )
+    nav = "".join('<a href="' + url + '">' + label + '</a>' for url,label in links)
     return (
         '<div class="ww-brand-bar" aria-label="WrestleWire official brand">'
-        '<a href="/" class="ww-brand-link" aria-label="WrestleWire official homepage">'
+        '<a href="' + home + '" class="ww-brand-link" aria-label="WrestleWire homepage">'
         '<img class="ww-brand-image" src="' + ASSET + '" '
         'alt="WrestleWire championship-belt wrestling-ring logo" '
         'width="600" height="433" decoding="async"></a>'
-        '<span class="ww-brand-tag">BEYOND THE BELL</span>'
-        '<nav class="ww-brand-nav" aria-label="WrestleWire quick links">'
-        '<a href="/">Home</a><a href="/latest/">Latest</a>'
-        '<a href="/wrestlers/">Wrestlers</a><a href="/search/">Search</a>'
-        '</nav></div>\n'
+        '<span class="ww-brand-tag">' + tag + '</span>'
+        '<nav class="ww-brand-nav" aria-label="' + nav_label + '">'
+        + nav + '</nav></div>\n'
     )
 
 
-def footer_logo() -> str:
+def footer_logo(hindi: bool = False) -> str:
+    home = "/hi/" if hindi else "/"
     return (
-        '<a class="ww-official-footer-logo" href="/" '
+        '<a class="ww-official-footer-logo" href="' + home + '" '
         'aria-label="WrestleWire — go to homepage">'
         '<img src="' + ASSET + '" width="600" height="433" loading="lazy" '
         'alt="WrestleWire official championship-belt logo"></a>'
@@ -166,6 +177,7 @@ def transform_html(html: str, path: pathlib.Path) -> str:
     # Website previews use the official logo; editorial article hero-photo previews
     # remain as the original, so the photography in each article is not displaced.
     is_home = path.name == "index.html" and path.parent == ROOT
+    is_hindi = path.relative_to(ROOT).parts[0] == "hi"
     has_og_image = bool(re.search(r'<meta\b(?=[^>]*\bproperty=["\']og:image["\'])', html, re.I))
     if is_home or not has_og_image:
         social_tag = '<meta property="og:image" content="' + SOCIAL + '">'
@@ -194,24 +206,24 @@ def transform_html(html: str, path: pathlib.Path) -> str:
         if matches != 1:
             raise ValueError("Homepage brand anchor not found")
     else:
-        existing = update_block(html, BODY_START, BODY_END, brand_bar())
+        existing = update_block(html, BODY_START, BODY_END, brand_bar(is_hindi))
         if existing is not None:
             html = existing
         else:
             html = re.sub(
                 r'(<body\b[^>]*>)',
-                lambda m: m.group(1) + "\n" + BODY_START + brand_bar() + BODY_END + "\n",
+                lambda m: m.group(1) + "\n" + BODY_START + brand_bar(is_hindi) + BODY_END + "\n",
                 html, count=1, flags=re.I
             )
 
     if re.search(r'<footer\b', html, re.I):
-        existing = update_block(html, FOOTER_START, FOOTER_END, footer_logo())
+        existing = update_block(html, FOOTER_START, FOOTER_END, footer_logo(is_hindi))
         if existing is not None:
             html = existing
         else:
             html = re.sub(
                 r'(<footer\b[^>]*>)',
-                lambda m: m.group(1) + FOOTER_START + footer_logo() + FOOTER_END,
+                lambda m: m.group(1) + FOOTER_START + footer_logo(is_hindi) + FOOTER_END,
                 html, count=1, flags=re.I
             )
     return html
