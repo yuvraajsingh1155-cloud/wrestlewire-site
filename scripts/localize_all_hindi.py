@@ -203,9 +203,17 @@ def main():
         dest=hi_target(src)
         digest=src_digest(txt)
         # New language controls and hreflang on original pages are idempotent.
-        en=add_head(txt,slug,"en")
-        add_alternates(en,slug,"en")
-        if not options.dry_run and write(src,str(en)):changed_en+=1
+        # Preserve original English HTML and inline JavaScript byte-for-byte.
+        # Only append shared controls and alternate locale metadata before </head>.
+        en=txt
+        if "/assets/ww-language.js" not in en:
+            en=en.replace("</head>",SHARED_HEAD+"</head>",1)
+        if f'hreflang="hi" href="{BASE}/hi{slug}"' not in en:
+            alt=f'<link rel="alternate" hreflang="hi" href="{BASE}/hi{slug}">'
+            alt+=f'<link rel="alternate" hreflang="en" href="{BASE}{slug}">'
+            alt+=f'<link rel="alternate" hreflang="x-default" href="{BASE}{slug}">'
+            en=en.replace("</head>",alt+"</head>",1)
+        if not options.dry_run and write(src,en):changed_en+=1
         if dest.relative_to(ROOT).as_posix() in HAND_TRANSLATIONS:
             # Respect prior human-written Hindi articles; add only language controls.
             hand=add_head(dest.read_text(encoding="utf-8"),slug,"hi")
@@ -225,6 +233,10 @@ def main():
         hi=add_head(txt,slug,"hi")
         add_alternates(hi,slug,"hi")
         hi.html["lang"]="hi"
+        for m in hi.head.find_all("meta"):
+            if m.get("name")=="description" or m.get("property") in ("og:title","og:description","og:image:alt","twitter:title","twitter:description"):
+                original=m.get("content","")
+                if original and should_translate(original,names):m["content"]=tr(original)
         for a in hi.find_all("a",href=True):
             a["href"]=localize_href(a["href"])
         for element in hi.find_all(True):
