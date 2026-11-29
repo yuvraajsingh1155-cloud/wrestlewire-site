@@ -32,7 +32,9 @@ jobs:
       - name: Run safe offline tests
         run: python -m unittest discover -s tests -v
       - name: Apply photo-safe reading experience
-        run: python scripts/upgrade_reader.py
+        run: |
+          python scripts/upgrade_reader.py
+          python scripts/apply_official_logo.py
       - name: Verify site links, sitemap, photo coverage and legacy articles
         run: python scripts/check_site_integrity.py
       - name: Publish upgraded archive without overwriting other work
@@ -44,6 +46,6 @@ jobs:
             echo "Reader upgrade already up-to-date"
             exit 0
           fi
-          git commit -m "ui: upgrade static archive reader and verified photo credits [skip ci]"
+          git commit -m "ui: upgrade static archive reader and verified photo credits"
           git pull --rebase origin main
           git push origin HEAD:main
