@@ -34,7 +34,9 @@ jobs:
       - name: Validate all 20 photo license records and content
         run: python -m unittest discover -s tests -v
       - name: Render 20 article pages, credits, navigation and sitemap
-        run: python scripts/publish_photo_features.py
+        run: |
+          python scripts/publish_photo_features.py
+          python scripts/apply_official_logo.py
       - name: Check that all twenty distinct images are present
         run: |
           python - <<'PY'
