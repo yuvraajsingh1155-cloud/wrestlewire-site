@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'scripts/localize_all_hindi.py'
+      - 'scripts/polish_hindi.py'
+      - 'tests/test_hindi_polish.py'
       - 'tests/test_hindi_localization.py'
       - 'assets/ww-language.js'
       - 'assets/ww-language.css'
@@ -55,6 +57,10 @@ jobs:
         run: python -m unittest discover -s tests -p test_hindi_localization.py -v
       - name: Translate all English pages and rebuild Hindi content cache
         run: python -u scripts/localize_all_hindi.py
+      - name: Polish brand names, official sources and high-visibility Hindi terminology
+        run: python scripts/polish_hindi.py
+      - name: Check Hindi polish doesn't alter links or fact wording
+        run: python -m unittest discover -s tests -p test_hindi_polish.py -v
       - name: Preserve English publication integrity
         run: python scripts/check_site_integrity.py
       - name: Check all Hindi mirrors and site language controls
