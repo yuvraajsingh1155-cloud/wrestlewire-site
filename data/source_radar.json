@@ -2,6 +2,27 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "GcvrwSx88S0",
+      "title": "Top 10 moments from Survivor Series: WarGames 2026 | WWE Top 10, Nov. 28, 2026",
+      "published": "2026-11-29T15:00:15Z",
+      "url": "https://www.youtube.com/watch?v=GcvrwSx88S0"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "Lk1FIoLi8Jc",
+      "title": "The aftermath of WarGames",
+      "published": "2026-11-29T14:30:34Z",
+      "url": "https://www.youtube.com/watch?v=Lk1FIoLi8Jc"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "FVETA5FBmzw",
+      "title": "FULL MATCH: Jon Moxley vs Jay Lethal | AEW Dynamite, 11/29/23",
+      "published": "2026-11-29T14:00:09Z",
+      "url": "https://www.youtube.com/watch?v=FVETA5FBmzw"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "fJRHjjVlZps",
       "title": "CM Punk and Seth Rollins finally implode for Team USA | Survivor Series: WarGames Recap: WWE Now",
       "published": "2026-11-29T06:43:03Z",
@@ -43,20 +64,6 @@
       "url": "https://www.youtube.com/watch?v=p0GEYYqWKQs"
     },
     {
-      "promotion": "WWE",
-      "video_id": "glFLKj06Ow0",
-      "title": "The Bloodline vs. The 946 | Men’s WarGames Match: Survivor Series: WarGames highlights",
-      "published": "2026-11-29T04:26:25Z",
-      "url": "https://www.youtube.com/watch?v=glFLKj06Ow0"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "IfnXVxTcw_c",
-      "title": "The Rocks drops the mic and toasts an iconic career: Survivor Series: WarGames highlights",
-      "published": "2026-11-29T04:18:05Z",
-      "url": "https://www.youtube.com/watch?v=IfnXVxTcw_c"
-    },
-    {
       "promotion": "AEW",
       "video_id": "T2SmJATmeMQ",
       "title": "FULL SEGMENT: Chris Jericho introduces \"The Lexicon of Le Champion\" | AEW Dynamite, 12/4/19",
@@ -90,13 +97,6 @@
       "title": "FULL MATCH: Chris Jericho vs Scorpio Sky - AEW World Championship | AEW Dynamite, 11/27/19",
       "published": "2026-11-27T10:00:01Z",
       "url": "https://www.youtube.com/watch?v=pl3qSjdRrN0"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "tYHOYNyKl2M",
-      "title": "Tommaso Ciampa vs Nick Wayne - C2 Gold League Match | | AEW Collision Thanksgiving 2026",
-      "published": "2026-11-27T04:00:36Z",
-      "url": "https://www.youtube.com/watch?v=tYHOYNyKl2M"
     }
   ]
 }
