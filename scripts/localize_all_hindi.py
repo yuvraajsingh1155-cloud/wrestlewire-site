@@ -257,17 +257,34 @@ def main():
                     pad_right=t[len(t.rstrip()):]
                     node.replace_with(pad_left+translated_value+pad_right)
         # Never overwrite canonical English article sources, URLs, or actual photo license.
-        hi.append(BeautifulSoup(f"<!-- {SOURCE_HASH}{digest} -->","html.parser"))
+        hi.body.append(Comment(f" {SOURCE_HASH}{digest} "))
         if not options.dry_run and write(dest,str(hi)):changed_hi+=1
         if i%25==0:print(f"Localized {i+1}/{len(originals)}, new texts {translated}, pages {changed_hi}",flush=True)
-    # A tiny dynamic dictionary supports client-JS headings and source-radar UI.
-    # Do NOT expose all full-length article paragraphs in client assets.
+    # Translate on-screen text also supplied by JS arrays and JSON feeds.
+    # Images, URLs, author names, raw JSON and event facts are never changed.
     if not options.dry_run:
+        try:
+            datafiles=[ROOT/"data/features-100.json",
+                       ROOT/"data/source_radar.json",
+                       ROOT/"data/wrestler-editorial-profiles.json"]
+            fields={"title","summary","description","n","name","s","history","r","tag","category"}
+            def gather(node,parent=""):
+                if isinstance(node,dict):
+                    for k,v in node.items():gather(v,k)
+                elif isinstance(node,list):
+                    for value in node:gather(value,parent)
+                elif isinstance(node,str) and parent in fields and should_translate(node,names):
+                    if len(node)<360:tr(node)
+            for file in datafiles:
+                if file.exists():gather(json.loads(file.read_text(encoding="utf-8")))
+        except (ValueError,OSError) as ex:
+            print("Dynamic dictionary source read warning:",type(ex).__name__,flush=True)
         for en,translation in {**cache,**GLOSSARY}.items():
             if 1<len(en)<170 and en!=translation and en.count("\n")<1:
                 dynamic[en]=translation
         if write(DYNAMIC,json.dumps(dynamic,ensure_ascii=False,separators=(",",":"))):print("Updated Hindi dynamic dictionary:",len(dynamic))
         write(CACHE,json.dumps(cache,ensure_ascii=False,separators=(",",":")))
+
     print(f"PASS: {len(originals)} original English HTML files; {changed_hi} Hindi mirror pages updated; {changed_en} English pages received language switch; {skipped} unchanged or human-curated; {translated} new phrase translations",flush=True)
     if options.limit==0 and not options.dry_run:
         all_targets=[hi_target(p) for p in originals]
