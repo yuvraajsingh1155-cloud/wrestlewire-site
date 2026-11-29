@@ -83,7 +83,7 @@ def refine(txt):
 def process_page(path):
     raw=path.read_text(encoding="utf-8")
     # Fast skip avoids reparsing unrelated documents.
-    if not any(old in raw for old,_ in WORDING) and "ww-logo" not in raw:return False
+    if not any(old in raw for old,_ in WORDING) and "ww-logo" not in raw and "पश्चिम" not in raw:return False
     soup=BeautifulSoup(raw,"html.parser")
     for element in soup.find_all(True):
         if element.name in IGNORE or element.find_parent(list(IGNORE)):continue
