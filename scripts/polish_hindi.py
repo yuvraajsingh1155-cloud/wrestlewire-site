@@ -105,8 +105,10 @@ def process_page(path):
     # The original visual header spells the brand as WRESTLE<b>WIRE</b>.
     # HTML translation operates on separate text nodes and can turn the two halves
     # into "पश्चिम" + "तार". Restore the approved brand, never rewrite the image.
-    for brand in soup.select("a.ww-logo"):
-        bold=brand.find("b")
+    for brand in soup.select("a.ww-logo, a.archive-brand, header a"):
+        combined=brand.get_text("",strip=True).replace(" ","").lower()
+        if combined not in {"पश्चिमतार","wrestlewire","वेस्टलेवायर","वेस्टलवायर","wrestlewire."}:continue
+        bold=brand.find("b") or brand.find("span")
         if bold:
             for direct in list(brand.children):
                 if isinstance(direct,NavigableString) and direct.strip():
