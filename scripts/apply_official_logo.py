@@ -220,7 +220,8 @@ def transform_html(html: str, path: pathlib.Path) -> str:
 def apply() -> dict:
     paths = [ROOT / "index.html"]
     paths.extend(sorted(ROOT.glob("**/index.html")))
-    if not 450 <= len(paths) <= 800:
+    # Includes original English pages and their complete /hi/ mirrors.
+    if not 450 <= len(paths) <= 1600:
         raise ValueError(f"Expected original site, not {len(paths)} HTML files")
     updated = 0
     types = {"articles": 0, "wrestlers": 0, "news": 0, "other": 0}
