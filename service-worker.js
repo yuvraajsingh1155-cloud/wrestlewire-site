@@ -1,6 +1,6 @@
-const CACHE="ww-static-v1";
+const CACHE="ww-static-v2-logo";
 const OFFLINE="/offline.html";
-const ASSETS=["/offline.html","/favicon.svg","/assets/ww-platform.css","/assets/ww-platform.js"];
+const ASSETS=["/offline.html","/favicon.svg","/favicon.ico","/assets/wrestlewire-logo.webp","/assets/wrestlewire-icon-48.png","/assets/ww-platform.css","/assets/ww-platform.js"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
 self.addEventListener("activate",event=>event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith("ww-static-")&&key!==CACHE)await caches.delete(key);await self.clients.claim()})()));
 self.addEventListener("fetch",event=>{
