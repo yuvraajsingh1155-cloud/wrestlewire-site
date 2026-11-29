@@ -43,7 +43,9 @@ jobs:
         run: |
           git config user.name "wrestlewire-archive[bot]"
           git config user.email "wrestlewire-archive[bot]@users.noreply.github.com"
-          git add articles/ wrestlers/
+          # Official logo verification may regenerate icon/manifest bytes too.
+          # Stage the complete deterministic output before attempting a rebase.
+          git add -A
           if git diff --cached --quiet; then
             echo "Reader upgrade already up-to-date"
             exit 0
