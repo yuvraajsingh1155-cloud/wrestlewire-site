@@ -51,6 +51,8 @@ jobs:
             git reset --hard origin/main
             python scripts/source_radar.py
             python scripts/publish_briefs.py
+            # Make even newly generated updates show the exact selected logo.
+            python scripts/apply_official_logo.py
             git add index.html data/source_radar.json
             # New posts are unindexed source briefs and never include unverified outcomes.
             if [ -d news ]; then git add -A news; fi
@@ -58,7 +60,7 @@ jobs:
               echo "No fresh official sources to publish."
               exit 0
             fi
-            git commit -m "newsroom: refresh verified WWE/AEW source links [skip ci]"
+            git commit -m "newsroom: refresh verified WWE/AEW source links"
             if git push origin HEAD:main; then
               echo "Source links updated safely on main."
               exit 0
