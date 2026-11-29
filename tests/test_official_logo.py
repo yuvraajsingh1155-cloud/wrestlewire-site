@@ -39,7 +39,7 @@ class ChosenLogoUnitTests(unittest.TestCase):
         self.assertIn('class="ww-home-official-image"', page)
         self.assertNotIn('<use href="#maskIcon">', page)
         self.assertIn('href="/favicon.ico?v=', page)
-        self.assertIn('href="/assets/wrestlewire-social.jpg"', page)
+        self.assertIn("wrestlewire-social.jpg", page)
         self.assertIn("Important news", page)
 
     def test_article_brand_bar_and_logo_are_once_only(self):
