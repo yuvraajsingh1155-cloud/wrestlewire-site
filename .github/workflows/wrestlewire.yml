@@ -39,7 +39,11 @@ jobs:
       - name: Install free image library used by site-wide logo tests
         run: python -m pip install "Pillow==11.2.1"
       - name: Verify official-feed security checks
-        run: python -m unittest discover -s tests -v
+        run: |
+          python -m unittest discover -s tests -p test_source_radar.py -v
+          python -m unittest discover -s tests -p test_publish_briefs.py -v
+          python -m unittest discover -s tests -p test_ai_drafts.py -v
+          python -m unittest discover -s tests -p test_official_logo.py -v
       - name: Fetch latest official WWE and AEW videos
         run: python scripts/source_radar.py
       - name: Commit verified official-source updates
