@@ -1,0 +1,23 @@
+/* Official WrestleWire identity, derived from the user-selected championship-belt logo.
+   Applied to every static page, including new and existing articles and profiles. */
+.ww-brand-bar{box-sizing:border-box!important;position:relative!important;isolation:isolate;z-index:22;min-height:74px;padding:7px max(17px,calc((100vw - 1260px)/2));display:flex!important;justify-content:space-between;align-items:center;gap:16px;background:#0b0c11!important;border-bottom:2px solid #c51831!important;color:#fff!important;font-family:system-ui,"Segoe UI",Arial,sans-serif}
+.ww-brand-bar a{text-decoration:none!important}
+.ww-brand-bar .ww-brand-link{display:inline-flex!important;align-items:center;min-height:64px;flex:none}
+.ww-brand-bar .ww-brand-image{display:block;width:132px;height:76px;max-width:40vw;object-fit:contain;object-position:left center;filter:drop-shadow(0 1px 4px #0009)}
+.ww-brand-bar .ww-brand-tag{font-size:10px!important;letter-spacing:.14em;font-weight:900;text-transform:uppercase;color:#dfc9d0!important;white-space:nowrap}
+.ww-brand-bar .ww-brand-nav{display:flex!important;align-items:center;gap:clamp(8px,1.3vw,18px);flex-wrap:wrap}
+.ww-brand-bar .ww-brand-nav a{font-size:12px!important;font-weight:800;letter-spacing:.035em;color:#f9f4f5!important;padding:7px 0}
+.ww-brand-bar .ww-brand-nav a:hover{color:#ff8497!important}
+.ww-official-home-logo{display:inline-flex;align-items:center;justify-content:center;flex:none;width:auto!important;min-width:135px}
+.ww-official-home-logo .ww-home-official-image{display:block;width:158px;max-width:22vw;height:91px;object-fit:contain;object-position:left center;filter:drop-shadow(0 1px 6px #0008)}
+.ww-official-footer-logo{display:inline-flex!important;align-items:center;vertical-align:middle;text-decoration:none!important;padding:5px 0;margin:0 12px 10px 0}
+.ww-official-footer-logo img{display:block;width:127px;max-width:35vw;height:82px;object-fit:contain}
+.ww-official-card-brand{position:absolute;bottom:7px;right:7px;z-index:5;display:block;width:64px;height:47px;pointer-events:none;background:url("/assets/wrestlewire-logo.webp") no-repeat center / contain;filter:drop-shadow(0 1px 5px #000d)}
+.ww-photo-story-card figure,.card-art,.ww-photo{position:relative}
+.ww-photo-story-card figure::after,.card-art::before,.ww-tile .ww-photo::after{content:"";position:absolute;bottom:7px;right:7px;z-index:5;display:block;width:62px;height:46px;pointer-events:none;background:url("/assets/wrestlewire-logo.webp") center/contain no-repeat;filter:drop-shadow(0 1px 6px #000e)}
+.ww-brandbar-skip{position:absolute;left:-9999px}
+.ww-brandbar-skip:focus{left:12px;top:12px;z-index:1000;background:#fff;color:#111;padding:10px}
+@media(max-width:1000px){.ww-brand-bar .ww-brand-tag{display:none}.ww-brand-bar .ww-brand-nav{gap:11px}}
+@media(max-width:700px){.ww-brand-bar{padding:3px 13px;min-height:62px;gap:5px}.ww-brand-bar .ww-brand-image{width:100px;height:62px}.ww-brand-bar .ww-brand-nav{gap:9px}.ww-brand-bar .ww-brand-nav a{font-size:10px!important}.ww-brand-bar .ww-brand-nav a:nth-child(3){display:none}.ww-official-home-logo .ww-home-official-image{width:110px;max-width:28vw;height:70px}.ww-official-footer-logo img{width:95px;height:65px}}
+@media(max-width:380px){.ww-brand-bar .ww-brand-nav a:nth-child(2){display:none}.ww-brand-bar .ww-brand-image{width:86px;height:57px}}
+@media(prefers-reduced-motion:reduce){.ww-brand-bar *, .ww-official-home-logo *{transition:none!important}}
