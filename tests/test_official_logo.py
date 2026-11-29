@@ -81,7 +81,7 @@ class ChosenLogoUnitTests(unittest.TestCase):
                 self.assertIn(brand.BRAND_HEAD_START, contents)
                 self.assertIn('href="/favicon.ico?v=', contents)
                 self.assertIn("/assets/wrestlewire-brand.css", contents)
-                if path == ROOT / "index.html":
+                if path in (ROOT / "index.html", ROOT / "hi" / "index.html"):
                     self.assertIn('class="ww-home-official-image"', contents)
                 else:
                     self.assertIn('class="ww-brand-bar"', contents)
