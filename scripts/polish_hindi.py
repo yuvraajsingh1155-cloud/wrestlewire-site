@@ -83,7 +83,7 @@ def refine(txt):
 def process_page(path):
     raw=path.read_text(encoding="utf-8")
     # Fast skip avoids reparsing unrelated documents.
-    if not any(old in raw for old,_ in WORDING):return False
+    if not any(old in raw for old,_ in WORDING) and "ww-logo" not in raw:return False
     soup=BeautifulSoup(raw,"html.parser")
     for element in soup.find_all(True):
         if element.name in IGNORE or element.find_parent(list(IGNORE)):continue
@@ -102,6 +102,35 @@ def process_page(path):
             original=str(child)
             updated=refine(original)
             if updated!=original:child.replace_with(updated)
+    # The original visual header spells the brand as WRESTLE<b>WIRE</b>.
+    # HTML translation operates on separate text nodes and can turn the two halves
+    # into "पश्चिम" + "तार". Restore the approved brand, never rewrite the image.
+    for brand in soup.select("a.ww-logo"):
+        bold=brand.find("b")
+        if bold:
+            for direct in list(brand.children):
+                if isinstance(direct,NavigableString) and direct.strip():
+                    direct.replace_with("WRESTLE")
+            bold.string="WIRE"
+    # These editorial hero phrases were split by inline <span> markup.
+    for title in soup.find_all("h1"):
+        if "REAL-PHOTO" in title.get_text(" ",strip=True) and "WRESTLING STORIES" in title.get_text(" ",strip=True):
+            for direct in list(title.children):
+                if isinstance(direct,NavigableString) and "REAL-PHOTO" in str(direct):
+                    direct.replace_with("20 असली तस्वीरों वाली ")
+            for span in title.find_all("span"):
+                if "WRESTLING STORIES" in span.get_text(" ",strip=True):
+                    span.string="रेसलिंग कहानियाँ"
+    # Translate common isolated navigation labels on the four manually authored
+    # Hindi pages without altering proper names embedded in longer source text.
+    exact={"Home":"होम","Latest":"ताज़ा अपडेट","Wrestlers":"रेसलर्स",
+           "Search":"खोजें","Share":"शेयर करें","Save":"सेव करें",
+           "Theme":"थीम","Results":"परिणाम","Events":"कार्यक्रम",
+           "Read story":"लेख पढ़ें","All 20 stories":"सभी 20 लेख"}
+    for element in soup.find_all(["a","button","span","option"]):
+        if element.find(True):continue
+        s=element.get_text(strip=True)
+        if s in exact:element.string=exact[s]
     value=str(soup)
     if value==raw:return False
     path.write_text(value,encoding="utf-8")
