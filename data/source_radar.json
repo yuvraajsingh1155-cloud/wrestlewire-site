@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "ldtEn0hqXuE",
+      "title": "FULL MATCH: Samoa Joe vs AR Fox | AEW Dynamite, 11/30/22",
+      "published": "2026-11-30T11:00:26Z",
+      "url": "https://www.youtube.com/watch?v=ldtEn0hqXuE"
+    },
+    {
       "promotion": "WWE",
       "video_id": "gY4FfTxM4zE",
       "title": "From the TOP of the cage!!!! 🔥",
@@ -90,13 +97,6 @@
       "title": "The Toni Storm Tapes | Episode 1: MUNDANITIES",
       "published": "2026-11-27T15:00:33Z",
       "url": "https://www.youtube.com/watch?v=1mSGkd8nUFY"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "dWc2HUrcO8I",
-      "title": "EXCLUSIVE: Hear from the Continental Classic competitors of AEW Dynamite Thanksgiving Eve!",
-      "published": "2026-11-27T12:00:39Z",
-      "url": "https://www.youtube.com/watch?v=dWc2HUrcO8I"
     }
   ]
 }
