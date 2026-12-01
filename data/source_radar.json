@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "k4bbOlgyNsA",
+      "title": "FULL MATCH: Dynamite Diamond Battle Royale | AEW Winter is Coming 2020",
+      "published": "2026-12-01T12:00:30Z",
+      "url": "https://www.youtube.com/watch?v=k4bbOlgyNsA"
+    },
+    {
       "promotion": "WWE",
       "video_id": "7jBQdAtS1k8",
       "title": "Royce Keys and The 946 BEAT DOWN Roman Reigns | Raw Recap: WWE Now",
@@ -90,13 +97,6 @@
       "title": "\"Timeless” Toni Storm recalls a rather unforgettable encounter… 😳📼",
       "published": "2026-11-29T16:54:19Z",
       "url": "https://www.youtube.com/watch?v=y8lCxsKTQEA"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "FVETA5FBmzw",
-      "title": "FULL MATCH: Jon Moxley vs Jay Lethal | AEW Dynamite, 11/29/23",
-      "published": "2026-11-29T14:00:09Z",
-      "url": "https://www.youtube.com/watch?v=FVETA5FBmzw"
     }
   ]
 }
