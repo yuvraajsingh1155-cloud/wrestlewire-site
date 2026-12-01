@@ -2,6 +2,20 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "7jBQdAtS1k8",
+      "title": "Royce Keys and The 946 BEAT DOWN Roman Reigns | Raw Recap: WWE Now",
+      "published": "2026-12-01T06:20:14Z",
+      "url": "https://www.youtube.com/watch?v=7jBQdAtS1k8"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "08nID0yonAQ",
+      "title": "FULL MATCH: Bryan Danielson vs Alan Angels + Hangman Page wants a FIGHT! | AEW Dynamite, 12/1/21",
+      "published": "2026-12-01T06:00:11Z",
+      "url": "https://www.youtube.com/watch?v=08nID0yonAQ"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "RQ1YI2HHItg",
       "title": "The 946 unleash a brutal beatdown on Roman Reigns: Raw highlights, Nov. 30, 2026",
       "published": "2026-12-01T04:14:48Z",
@@ -50,13 +64,6 @@
       "url": "https://www.youtube.com/watch?v=8eqPLtmfrUk"
     },
     {
-      "promotion": "WWE",
-      "video_id": "Sbqkac0gUL8",
-      "title": "We are so FREAKIN’ back 🔥 #WWERaw",
-      "published": "2026-12-01T03:35:42Z",
-      "url": "https://www.youtube.com/watch?v=Sbqkac0gUL8"
-    },
-    {
       "promotion": "AEW",
       "video_id": "oAaFW8FWOuA",
       "title": "samoa joe having a laugh 😆",
@@ -90,13 +97,6 @@
       "title": "FULL MATCH: Jon Moxley vs Jay Lethal | AEW Dynamite, 11/29/23",
       "published": "2026-11-29T14:00:09Z",
       "url": "https://www.youtube.com/watch?v=FVETA5FBmzw"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "T2SmJATmeMQ",
-      "title": "FULL SEGMENT: Chris Jericho introduces \"The Lexicon of Le Champion\" | AEW Dynamite, 12/4/19",
-      "published": "2026-11-28T11:00:05Z",
-      "url": "https://www.youtube.com/watch?v=T2SmJATmeMQ"
     }
   ]
 }
