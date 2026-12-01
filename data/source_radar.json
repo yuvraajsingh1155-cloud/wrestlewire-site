@@ -2,6 +2,20 @@
   "entries": [
     {
       "promotion": "AEW",
+      "video_id": "y2zmx7KYhcg",
+      "title": "Best of Will Ospreay | AEW Top 10",
+      "published": "2026-12-01T16:00:27Z",
+      "url": "https://www.youtube.com/watch?v=y2zmx7KYhcg"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "nLsS82Xhpog",
+      "title": "Is this how you treat your friends, Liv Morgan? 🤨",
+      "published": "2026-12-01T15:34:04Z",
+      "url": "https://www.youtube.com/watch?v=nLsS82Xhpog"
+    },
+    {
+      "promotion": "AEW",
       "video_id": "k4bbOlgyNsA",
       "title": "FULL MATCH: Dynamite Diamond Battle Royale | AEW Winter is Coming 2020",
       "published": "2026-12-01T12:00:30Z",
@@ -64,13 +78,6 @@
       "url": "https://www.youtube.com/watch?v=ixVO1PtXhCc"
     },
     {
-      "promotion": "WWE",
-      "video_id": "8eqPLtmfrUk",
-      "title": "Roman Reigns is ready for whatever 946 is gonna throw at him 👊💥 #WWERaw",
-      "published": "2026-12-01T03:44:47Z",
-      "url": "https://www.youtube.com/watch?v=8eqPLtmfrUk"
-    },
-    {
       "promotion": "AEW",
       "video_id": "oAaFW8FWOuA",
       "title": "samoa joe having a laugh 😆",
@@ -90,13 +97,6 @@
       "title": "FULL MATCH: Samoa Joe vs AR Fox | AEW Dynamite, 11/30/22",
       "published": "2026-11-30T11:00:26Z",
       "url": "https://www.youtube.com/watch?v=ldtEn0hqXuE"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "y8lCxsKTQEA",
-      "title": "\"Timeless” Toni Storm recalls a rather unforgettable encounter… 😳📼",
-      "published": "2026-11-29T16:54:19Z",
-      "url": "https://www.youtube.com/watch?v=y8lCxsKTQEA"
     }
   ]
 }
