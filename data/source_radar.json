@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "L_WuiMvnH6Y",
+      "title": "FULL MATCH: Will Ospreay vs Kenny Omega - AEW World Championship | AEW All In: London 2026",
+      "published": "2026-12-02T11:00:05Z",
+      "url": "https://www.youtube.com/watch?v=L_WuiMvnH6Y"
+    },
+    {
       "promotion": "WWE",
       "video_id": "l8ZkFx7APcE",
       "title": "FULL MATCH: Zilla Fatu vs. EK Prosper vs. Kam Hendrix vs. Tristan Angels: NXT highlights",
@@ -90,13 +97,6 @@
       "title": "cope was ready this time 😅",
       "published": "2026-12-01T01:14:54Z",
       "url": "https://www.youtube.com/watch?v=Xnuq_hmpcJk"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "ldtEn0hqXuE",
-      "title": "FULL MATCH: Samoa Joe vs AR Fox | AEW Dynamite, 11/30/22",
-      "published": "2026-11-30T11:00:26Z",
-      "url": "https://www.youtube.com/watch?v=ldtEn0hqXuE"
     }
   ]
 }
