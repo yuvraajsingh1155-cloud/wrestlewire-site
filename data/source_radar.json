@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "KNilHO8YBt0",
+      "title": "WWE Evolve FULL EPISODE: December 2, 2026",
+      "published": "2026-12-03T14:30:07Z",
+      "url": "https://www.youtube.com/watch?v=KNilHO8YBt0"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "6ju2T5iZrtE",
+      "title": "FULL MATCH: LA Knight vs. Jey Uso | Last Time is Now Tournament Semifinal: Raw, Dec. 1, 2025",
+      "published": "2026-12-03T14:00:16Z",
+      "url": "https://www.youtube.com/watch?v=6ju2T5iZrtE"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "dQNIbBz8bwc",
+      "title": "CM Punk teaming with rivals: WWE Playlist",
+      "published": "2026-12-03T13:00:07Z",
+      "url": "https://www.youtube.com/watch?v=dQNIbBz8bwc"
+    },
+    {
       "promotion": "AEW",
       "video_id": "bPq5BL4xw6g",
       "title": "The Young Bucks & MCMG vs FTR & Kasper Brothers | AEW Collision, 12/2/26",
@@ -76,27 +97,6 @@
       "title": "Best of Seth Rollins: Full Match Marathon",
       "published": "2026-12-02T21:03:14Z",
       "url": "https://www.youtube.com/watch?v=NYpIROw3UKA"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "XILkDF-AeNI",
-      "title": "TAKE YOUR SPOT BACK, BAYLEY! 🙌",
-      "published": "2026-12-02T21:00:03Z",
-      "url": "https://www.youtube.com/watch?v=XILkDF-AeNI"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "FYtWIYKnyeQ",
-      "title": "Top 10 WWE NXT moments: WWE Top 10, Dec. 1, 2026",
-      "published": "2026-12-02T20:00:32Z",
-      "url": "https://www.youtube.com/watch?v=FYtWIYKnyeQ"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "Bp7TGOaP_FA",
-      "title": "Seth Rollins earned this W 🔥",
-      "published": "2026-12-02T20:00:27Z",
-      "url": "https://www.youtube.com/watch?v=Bp7TGOaP_FA"
     }
   ]
 }
