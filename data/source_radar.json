@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "j8m1IMUBABE",
+      "title": "Naraku SPRAYS Joe Hendry with green mist: WWE Main Event highlights, Dec. 2, 2026",
+      "published": "2026-12-03T19:30:33Z",
+      "url": "https://www.youtube.com/watch?v=j8m1IMUBABE"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "3YSR7EC5W8M",
+      "title": "Lola Vice brings the heat to Chantel Monroe: WWE Main Event highlights, Dec. 2, 2026",
+      "published": "2026-12-03T19:00:35Z",
+      "url": "https://www.youtube.com/watch?v=3YSR7EC5W8M"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "AKU7loBhA4U",
+      "title": "This was uncalled for Tiffany Stratton 😡",
+      "published": "2026-12-03T18:30:18Z",
+      "url": "https://www.youtube.com/watch?v=AKU7loBhA4U"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "KS14G1ejNzo",
+      "title": "What a performance by these women inside WarGames 👏👏👏",
+      "published": "2026-12-03T17:26:26Z",
+      "url": "https://www.youtube.com/watch?v=KS14G1ejNzo"
+    },
+    {
       "promotion": "AEW",
       "video_id": "9M69ihnPx-4",
       "title": "FULL MATCH: 2024 Dynamite Diamond Battle Royale | AEW Dynamite, 12/4/24",
@@ -69,34 +97,6 @@
       "title": "Ilja Dragunov & The Dangerous New Level fight off The Don Callis Family | AEW Collision, 12/2/26",
       "published": "2026-12-03T06:15:29Z",
       "url": "https://www.youtube.com/watch?v=OSh8Cg2WFqE"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "YYJTWzCBWSw",
-      "title": "It's an 18-MAN TAG TEAM MATCH! The Don Callis Family shows what's up! | AEW Collision, 12/2/26",
-      "published": "2026-12-03T06:10:25Z",
-      "url": "https://www.youtube.com/watch?v=YYJTWzCBWSw"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "xYQNj9681zo",
-      "title": "Best of Seth Rollins: Full Match Marathon",
-      "published": "2026-12-03T05:48:54Z",
-      "url": "https://www.youtube.com/watch?v=xYQNj9681zo"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "QbuY9As8pbo",
-      "title": "IS SHE OKAY?? 😂",
-      "published": "2026-12-02T22:00:08Z",
-      "url": "https://www.youtube.com/watch?v=QbuY9As8pbo"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "NYpIROw3UKA",
-      "title": "Best of Seth Rollins: Full Match Marathon",
-      "published": "2026-12-02T21:03:14Z",
-      "url": "https://www.youtube.com/watch?v=NYpIROw3UKA"
     }
   ]
 }
