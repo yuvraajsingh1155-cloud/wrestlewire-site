@@ -2,6 +2,13 @@
   "entries": [
     {
       "promotion": "AEW",
+      "video_id": "GnegToEnCzY",
+      "title": "FULL MATCH: Jon Moxley vs Joey Janela | AEW Dynamite, 12/4/19",
+      "published": "2026-12-04T10:00:20Z",
+      "url": "https://www.youtube.com/watch?v=GnegToEnCzY"
+    },
+    {
+      "promotion": "AEW",
       "video_id": "bt70WSjWWEc",
       "title": "The Toni Storm Tapes | Episode 2 Trailer",
       "published": "2026-12-04T00:00:39Z",
@@ -90,13 +97,6 @@
       "title": "Athena gets in on the post-match action! | AEW Collision, 12/2/26",
       "published": "2026-12-03T06:20:12Z",
       "url": "https://www.youtube.com/watch?v=wBkjCcw3L1A"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "64i1PQoxVcU",
-      "title": "Ilja Dragunov & The Dangerous New Level fight off The Don Callis Family | AEW Collision, 12/2/26",
-      "published": "2026-12-03T06:15:32Z",
-      "url": "https://www.youtube.com/watch?v=64i1PQoxVcU"
     }
   ]
 }
