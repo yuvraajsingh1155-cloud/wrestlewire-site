@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "OBkojdnb9AQ",
+      "title": "Every Brock Lesnar appearance from his final year: WWE Playlist",
+      "published": "2026-12-04T13:00:33Z",
+      "url": "https://www.youtube.com/watch?v=OBkojdnb9AQ"
+    },
+    {
       "promotion": "AEW",
       "video_id": "GnegToEnCzY",
       "title": "FULL MATCH: Jon Moxley vs Joey Janela | AEW Dynamite, 12/4/19",
@@ -90,13 +97,6 @@
       "title": "Athena gets in on the post-match action! | AEW Collision, 12/2/26",
       "published": "2026-12-03T06:20:33Z",
       "url": "https://www.youtube.com/watch?v=WfkPOyPdo7U"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "wBkjCcw3L1A",
-      "title": "Athena gets in on the post-match action! | AEW Collision, 12/2/26",
-      "published": "2026-12-03T06:20:12Z",
-      "url": "https://www.youtube.com/watch?v=wBkjCcw3L1A"
     }
   ]
 }
