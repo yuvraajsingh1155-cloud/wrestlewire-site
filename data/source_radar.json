@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "CEFIcXyEoZA",
+      "title": "One night with Toni Storm… 👀📼",
+      "published": "2026-12-04T22:00:44Z",
+      "url": "https://www.youtube.com/watch?v=CEFIcXyEoZA"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "_jfRSCcL5AM",
+      "title": "Tiffany and Blake couldn’t believe it 😂",
+      "published": "2026-12-04T20:19:59Z",
+      "url": "https://www.youtube.com/watch?v=_jfRSCcL5AM"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "riNQWDXlQS0",
+      "title": "Gunther struck at the perfect time 😮‍💨",
+      "published": "2026-12-04T19:30:28Z",
+      "url": "https://www.youtube.com/watch?v=riNQWDXlQS0"
+    },
+    {
       "promotion": "WWE",
       "video_id": "w_mneRmtKaM",
       "title": "Fatal Influence’s WarGames debut: Survivor Series Vlog",
@@ -57,13 +78,6 @@
       "url": "https://www.youtube.com/watch?v=0BWVLgwX7Vk"
     },
     {
-      "promotion": "WWE",
-      "video_id": "OBkojdnb9AQ",
-      "title": "Every Brock Lesnar appearance from his final year: WWE Playlist",
-      "published": "2026-12-04T13:00:33Z",
-      "url": "https://www.youtube.com/watch?v=OBkojdnb9AQ"
-    },
-    {
       "promotion": "AEW",
       "video_id": "GnegToEnCzY",
       "title": "FULL MATCH: Jon Moxley vs Joey Janela | AEW Dynamite, 12/4/19",
@@ -78,25 +92,11 @@
       "url": "https://www.youtube.com/watch?v=bt70WSjWWEc"
     },
     {
-      "promotion": "WWE",
-      "video_id": "j8m1IMUBABE",
-      "title": "Naraku SPRAYS Joe Hendry with green mist: WWE Main Event highlights, Dec. 2, 2026",
-      "published": "2026-12-03T19:30:33Z",
-      "url": "https://www.youtube.com/watch?v=j8m1IMUBABE"
-    },
-    {
       "promotion": "AEW",
       "video_id": "9M69ihnPx-4",
       "title": "FULL MATCH: 2024 Dynamite Diamond Battle Royale | AEW Dynamite, 12/4/24",
       "published": "2026-12-03T15:00:05Z",
       "url": "https://www.youtube.com/watch?v=9M69ihnPx-4"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "bPq5BL4xw6g",
-      "title": "The Young Bucks & MCMG vs FTR & Kasper Brothers | AEW Collision, 12/2/26",
-      "published": "2026-12-03T06:30:28Z",
-      "url": "https://www.youtube.com/watch?v=bPq5BL4xw6g"
     }
   ]
 }
