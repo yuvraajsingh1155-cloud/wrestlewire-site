@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "w_mneRmtKaM",
+      "title": "Fatal Influence’s WarGames debut: Survivor Series Vlog",
+      "published": "2026-12-04T19:00:21Z",
+      "url": "https://www.youtube.com/watch?v=w_mneRmtKaM"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "i8Vcad9ik_Y",
+      "title": "EXCLUSIVE: Hear from the 12/2 Continental Classic competitors! | All Elite Wrestling",
+      "published": "2026-12-04T19:00:14Z",
+      "url": "https://www.youtube.com/watch?v=i8Vcad9ik_Y"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "1ugzSyV5EXg",
+      "title": "You got a friend in Paige, Chelsea Green! 🙌",
+      "published": "2026-12-04T18:22:43Z",
+      "url": "https://www.youtube.com/watch?v=1ugzSyV5EXg"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "RK_jNIXm9sU",
+      "title": "Damian Priest isn’t asking for respect, he’s DEMANDING it! 😳",
+      "published": "2026-12-04T17:56:33Z",
+      "url": "https://www.youtube.com/watch?v=RK_jNIXm9sU"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "YGeM-2G2Yqs",
+      "title": "Things are going to get interesting… 👀",
+      "published": "2026-12-04T17:00:38Z",
+      "url": "https://www.youtube.com/watch?v=YGeM-2G2Yqs"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "ceR6XFBjnxk",
+      "title": "Penta put the team on his back 😤",
+      "published": "2026-12-04T16:30:16Z",
+      "url": "https://www.youtube.com/watch?v=ceR6XFBjnxk"
+    },
+    {
       "promotion": "AEW",
       "video_id": "4v1g9qASNp0",
       "title": "The Toni Storm Tapes | Episode 2: SPIRIT OF LOVE",
@@ -43,27 +85,6 @@
       "url": "https://www.youtube.com/watch?v=j8m1IMUBABE"
     },
     {
-      "promotion": "WWE",
-      "video_id": "3YSR7EC5W8M",
-      "title": "Lola Vice brings the heat to Chantel Monroe: WWE Main Event highlights, Dec. 2, 2026",
-      "published": "2026-12-03T19:00:35Z",
-      "url": "https://www.youtube.com/watch?v=3YSR7EC5W8M"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "AKU7loBhA4U",
-      "title": "This was uncalled for Tiffany Stratton 😡",
-      "published": "2026-12-03T18:30:18Z",
-      "url": "https://www.youtube.com/watch?v=AKU7loBhA4U"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "KS14G1ejNzo",
-      "title": "What a performance by these women inside WarGames 👏👏👏",
-      "published": "2026-12-03T17:26:26Z",
-      "url": "https://www.youtube.com/watch?v=KS14G1ejNzo"
-    },
-    {
       "promotion": "AEW",
       "video_id": "9M69ihnPx-4",
       "title": "FULL MATCH: 2024 Dynamite Diamond Battle Royale | AEW Dynamite, 12/4/24",
@@ -71,32 +92,11 @@
       "url": "https://www.youtube.com/watch?v=9M69ihnPx-4"
     },
     {
-      "promotion": "WWE",
-      "video_id": "KNilHO8YBt0",
-      "title": "WWE Evolve FULL EPISODE: December 2, 2026",
-      "published": "2026-12-03T14:30:07Z",
-      "url": "https://www.youtube.com/watch?v=KNilHO8YBt0"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "6ju2T5iZrtE",
-      "title": "FULL MATCH: LA Knight vs. Jey Uso | Last Time is Now Tournament Semifinal: Raw, Dec. 1, 2025",
-      "published": "2026-12-03T14:00:16Z",
-      "url": "https://www.youtube.com/watch?v=6ju2T5iZrtE"
-    },
-    {
       "promotion": "AEW",
       "video_id": "bPq5BL4xw6g",
       "title": "The Young Bucks & MCMG vs FTR & Kasper Brothers | AEW Collision, 12/2/26",
       "published": "2026-12-03T06:30:28Z",
       "url": "https://www.youtube.com/watch?v=bPq5BL4xw6g"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "A4N24v-KuIo",
-      "title": "The Young Bucks & MCMG vs FTR & Kasper Brothers | AEW Collision, 12/2/26",
-      "published": "2026-12-03T06:30:17Z",
-      "url": "https://www.youtube.com/watch?v=A4N24v-KuIo"
     }
   ]
 }
