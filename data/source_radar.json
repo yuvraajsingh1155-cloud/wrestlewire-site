@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "4v1g9qASNp0",
+      "title": "The Toni Storm Tapes | Episode 2: SPIRIT OF LOVE",
+      "published": "2026-12-04T15:00:05Z",
+      "url": "https://www.youtube.com/watch?v=4v1g9qASNp0"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "0BWVLgwX7Vk",
+      "title": "Pre-Show and first preliminary match: Riyadh Season Zuffa Boxing 14",
+      "published": "2026-12-04T13:55:23Z",
+      "url": "https://www.youtube.com/watch?v=0BWVLgwX7Vk"
+    },
+    {
       "promotion": "WWE",
       "video_id": "OBkojdnb9AQ",
       "title": "Every Brock Lesnar appearance from his final year: WWE Playlist",
@@ -71,13 +85,6 @@
       "url": "https://www.youtube.com/watch?v=6ju2T5iZrtE"
     },
     {
-      "promotion": "WWE",
-      "video_id": "dQNIbBz8bwc",
-      "title": "CM Punk teaming with rivals: WWE Playlist",
-      "published": "2026-12-03T13:00:07Z",
-      "url": "https://www.youtube.com/watch?v=dQNIbBz8bwc"
-    },
-    {
       "promotion": "AEW",
       "video_id": "bPq5BL4xw6g",
       "title": "The Young Bucks & MCMG vs FTR & Kasper Brothers | AEW Collision, 12/2/26",
@@ -90,13 +97,6 @@
       "title": "The Young Bucks & MCMG vs FTR & Kasper Brothers | AEW Collision, 12/2/26",
       "published": "2026-12-03T06:30:17Z",
       "url": "https://www.youtube.com/watch?v=A4N24v-KuIo"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "WfkPOyPdo7U",
-      "title": "Athena gets in on the post-match action! | AEW Collision, 12/2/26",
-      "published": "2026-12-03T06:20:33Z",
-      "url": "https://www.youtube.com/watch?v=WfkPOyPdo7U"
     }
   ]
 }
