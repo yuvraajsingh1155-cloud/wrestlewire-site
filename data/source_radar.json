@@ -2,6 +2,34 @@
   "entries": [
     {
       "promotion": "AEW",
+      "video_id": "hw3qR4zZAF4",
+      "title": "MJF and Kyle Fletcher meet in a Ladder Match for the AEW World Title at Worlds End!",
+      "published": "2026-12-05T20:00:36Z",
+      "url": "https://www.youtube.com/watch?v=hw3qR4zZAF4"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "VuJXCHCoPEM",
+      "title": "Top 10 SmackDown moments: WWE Top 10, Dec. 4, 2026",
+      "published": "2026-12-05T20:00:20Z",
+      "url": "https://www.youtube.com/watch?v=VuJXCHCoPEM"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "tqNxAaOc1xo",
+      "title": "The Young Bucks & MCMG vs FTR & Kasper Brothers | AEW Collision, 12/2/26",
+      "published": "2026-12-05T19:30:16Z",
+      "url": "https://www.youtube.com/watch?v=tqNxAaOc1xo"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "BFgJZT52LWg",
+      "title": "Athena gets in on the post-match action! | AEW Collision, 12/2/26",
+      "published": "2026-12-05T19:15:16Z",
+      "url": "https://www.youtube.com/watch?v=BFgJZT52LWg"
+    },
+    {
+      "promotion": "AEW",
       "video_id": "alHIWIgrDIg",
       "title": "Ilja Dragunov & The Dangerous New Level fight off The Don Callis Family | AEW Collision, 12/2/26",
       "published": "2026-12-05T19:00:05Z",
@@ -43,27 +71,6 @@
       "url": "https://www.youtube.com/watch?v=qsZhLdX0_EI"
     },
     {
-      "promotion": "AEW",
-      "video_id": "Bqe6i2zVtOI",
-      "title": "Marina Shafir is FRIGHTENING 😱",
-      "published": "2026-12-05T17:56:25Z",
-      "url": "https://www.youtube.com/watch?v=Bqe6i2zVtOI"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "SACREXSxDx0",
-      "title": "Wrathlander and Brawling Birds must be separated by security! | AEW Dynamite, 12/2/26",
-      "published": "2026-12-05T17:55:28Z",
-      "url": "https://www.youtube.com/watch?v=SACREXSxDx0"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "a8uHxwDrR6o",
-      "title": "Jon Moxley vs Tommaso Ciampa in Continental Classic Gold League Match | AEW Dynamite, 12/2/26",
-      "published": "2026-12-05T17:45:16Z",
-      "url": "https://www.youtube.com/watch?v=a8uHxwDrR6o"
-    },
-    {
       "promotion": "WWE",
       "video_id": "PbHcYx4uV-M",
       "title": "The Irresistible Forces are back and looking for Gold",
@@ -90,13 +97,6 @@
       "title": "EXCLUSIVE: Danhausen demands payment for Ricky Saints’ damages: SmackDown highlights, Dec. 4, 2026",
       "published": "2026-12-05T04:38:37Z",
       "url": "https://www.youtube.com/watch?v=UHFKnwclh_0"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "oQ_S2yVVVig",
-      "title": "Full SmackDown highlights: Dec. 4, 2026",
-      "published": "2026-12-05T04:10:43Z",
-      "url": "https://www.youtube.com/watch?v=oQ_S2yVVVig"
     }
   ]
 }
