@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "NwXCtwph8vc",
+      "title": "Craziest kickouts of 2026: WWE Top 10, Dec. 6, 2026",
+      "published": "2026-12-06T13:00:37Z",
+      "url": "https://www.youtube.com/watch?v=NwXCtwph8vc"
+    },
+    {
       "promotion": "AEW",
       "video_id": "-Di9bFwunn4",
       "title": "Nick Wayne vs The Jet in Continental Classic Gold League Match | AEW Collision, 12/5/26",
@@ -90,13 +97,6 @@
       "title": "Sami Zayn does deserve some respect... right?",
       "published": "2026-12-05T22:00:11Z",
       "url": "https://www.youtube.com/watch?v=2ijf4E49nww"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "VuJXCHCoPEM",
-      "title": "Top 10 SmackDown moments: WWE Top 10, Dec. 4, 2026",
-      "published": "2026-12-05T20:00:20Z",
-      "url": "https://www.youtube.com/watch?v=VuJXCHCoPEM"
     }
   ]
 }
