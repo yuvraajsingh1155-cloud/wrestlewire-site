@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "2ijf4E49nww",
+      "title": "Sami Zayn does deserve some respect... right?",
+      "published": "2026-12-05T22:00:11Z",
+      "url": "https://www.youtube.com/watch?v=2ijf4E49nww"
+    },
+    {
       "promotion": "AEW",
       "video_id": "hw3qR4zZAF4",
       "title": "MJF and Kyle Fletcher meet in a Ladder Match for the AEW World Title at Worlds End!",
@@ -90,13 +97,6 @@
       "title": "EXCLUSIVE: Lil Yachty & Damian Priest set for one-on-one matchup: SmackDown highlights, Dec. 4, 2026",
       "published": "2026-12-05T05:00:19Z",
       "url": "https://www.youtube.com/watch?v=5POmokINkEM"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "UHFKnwclh_0",
-      "title": "EXCLUSIVE: Danhausen demands payment for Ricky Saints’ damages: SmackDown highlights, Dec. 4, 2026",
-      "published": "2026-12-05T04:38:37Z",
-      "url": "https://www.youtube.com/watch?v=UHFKnwclh_0"
     }
   ]
 }
