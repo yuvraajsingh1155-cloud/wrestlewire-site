@@ -2,6 +2,20 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "O7sPDB_in20",
+      "title": "The Finn Bálor & Gunther situation has gotten out of control",
+      "published": "2026-12-06T14:30:25Z",
+      "url": "https://www.youtube.com/watch?v=O7sPDB_in20"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "qd2gGWrHU-U",
+      "title": "FULL MATCH: Intercontinental Title Ladder Match: WrestleMania 42",
+      "published": "2026-12-06T14:00:04Z",
+      "url": "https://www.youtube.com/watch?v=qd2gGWrHU-U"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "NwXCtwph8vc",
       "title": "Craziest kickouts of 2026: WWE Top 10, Dec. 6, 2026",
       "published": "2026-12-06T13:00:37Z",
@@ -83,20 +97,6 @@
       "title": "FULL EPISODE: Lucha Libre AAA, December 5, 2026",
       "published": "2026-12-06T03:07:16Z",
       "url": "https://www.youtube.com/watch?v=b1_49GZSvjI"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "b47vTX_lRsQ",
-      "title": "Dominik Mysterio crashes Team Mexico’s celebration: Lucha Libre AAA highlights, Dec. 5, 2026",
-      "published": "2026-12-06T03:02:38Z",
-      "url": "https://www.youtube.com/watch?v=b47vTX_lRsQ"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "2ijf4E49nww",
-      "title": "Sami Zayn does deserve some respect... right?",
-      "published": "2026-12-05T22:00:11Z",
-      "url": "https://www.youtube.com/watch?v=2ijf4E49nww"
     }
   ]
 }
