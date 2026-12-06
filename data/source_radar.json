@@ -2,6 +2,13 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "Kgn9qPFKxfA",
+      "title": "Sami Zayn DID NOT hold back on Kevin Owens! 😳",
+      "published": "2026-12-06T20:38:53Z",
+      "url": "https://www.youtube.com/watch?v=Kgn9qPFKxfA"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "YFi7RrVvwi8",
       "title": "Rey Fenix can do it ALL 🙌",
       "published": "2026-12-06T17:15:37Z",
@@ -90,13 +97,6 @@
       "title": "Mercedes Moné vs AZM - AEW Women's World Championship | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:25:17Z",
       "url": "https://www.youtube.com/watch?v=xLMlMqaVscs"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "ARMVtSdVB_I",
-      "title": "Decibel advances in Rey Fenix Cruiserweight tournament: Lucha Libre AAA highlights, Dec. 5, 2026",
-      "published": "2026-12-06T03:22:49Z",
-      "url": "https://www.youtube.com/watch?v=ARMVtSdVB_I"
     }
   ]
 }
