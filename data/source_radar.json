@@ -2,6 +2,27 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "YFi7RrVvwi8",
+      "title": "Rey Fenix can do it ALL 🙌",
+      "published": "2026-12-06T17:15:37Z",
+      "url": "https://www.youtube.com/watch?v=YFi7RrVvwi8"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "AD-fVW42JK8",
+      "title": "Lil' Yatchy wants some revenge on Damien Priest",
+      "published": "2026-12-06T17:00:33Z",
+      "url": "https://www.youtube.com/watch?v=AD-fVW42JK8"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "YsCSy1189bs",
+      "title": "Damian Priest | WWE x Ram: Show of Power",
+      "published": "2026-12-06T17:00:09Z",
+      "url": "https://www.youtube.com/watch?v=YsCSy1189bs"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "O7sPDB_in20",
       "title": "The Finn Bálor & Gunther situation has gotten out of control",
       "published": "2026-12-06T14:30:25Z",
@@ -76,27 +97,6 @@
       "title": "Decibel advances in Rey Fenix Cruiserweight tournament: Lucha Libre AAA highlights, Dec. 5, 2026",
       "published": "2026-12-06T03:22:49Z",
       "url": "https://www.youtube.com/watch?v=ARMVtSdVB_I"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "wHcSM1LXgKA",
-      "title": "Darby Allin & Steve Borden CRASH the Adam Copeland Retirement Celebration! | AEW Collision, 12/5/26",
-      "published": "2026-12-06T03:20:27Z",
-      "url": "https://www.youtube.com/watch?v=wHcSM1LXgKA"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "P8kVufRGj5I",
-      "title": "Ricochet vs Bandido in Continental Classic Blue League Match | AEW Collision, 12/5/26",
-      "published": "2026-12-06T03:15:37Z",
-      "url": "https://www.youtube.com/watch?v=P8kVufRGj5I"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "b1_49GZSvjI",
-      "title": "FULL EPISODE: Lucha Libre AAA, December 5, 2026",
-      "published": "2026-12-06T03:07:16Z",
-      "url": "https://www.youtube.com/watch?v=b1_49GZSvjI"
     }
   ]
 }
