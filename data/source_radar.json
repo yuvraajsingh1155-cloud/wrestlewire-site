@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "-nTcifgr6jw",
+      "title": "EXCLUSIVE: Hear from the 12/5 AEW Collision Continental Classic competitors! | All Elite Wrestling",
+      "published": "2026-12-07T22:00:01Z",
+      "url": "https://www.youtube.com/watch?v=-nTcifgr6jw"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "rwPBnVUXQiA",
+      "title": "Hangman Adam Page | Close Up with Renee Paquette",
+      "published": "2026-12-07T20:46:12Z",
+      "url": "https://www.youtube.com/watch?v=rwPBnVUXQiA"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "1o-PTen4UTs",
+      "title": "NEVER leave a friend behind unless it’s Roxanne Perez apparently… 😒",
+      "published": "2026-12-07T20:30:14Z",
+      "url": "https://www.youtube.com/watch?v=1o-PTen4UTs"
+    },
+    {
       "promotion": "WWE",
       "video_id": "Ggu22315KV4",
       "title": "It wasn’t easy, but Chad Gable took the big man down! 💪",
@@ -50,13 +71,6 @@
       "url": "https://www.youtube.com/watch?v=JLzd7ZCAVLs"
     },
     {
-      "promotion": "WWE",
-      "video_id": "yLxXPGzbAn4",
-      "title": "FULL MATCH: LA Knight vs. Gunther | Last Time is Now Tournament Final: SmackDown, Dec. 5, 2025",
-      "published": "2026-12-07T14:00:26Z",
-      "url": "https://www.youtube.com/watch?v=yLxXPGzbAn4"
-    },
-    {
       "promotion": "AEW",
       "video_id": "-Di9bFwunn4",
       "title": "Nick Wayne vs The Jet in Continental Classic Gold League Match | AEW Collision, 12/5/26",
@@ -83,20 +97,6 @@
       "title": "What made Athena FURIOUS? | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:35:07Z",
       "url": "https://www.youtube.com/watch?v=lpFR3xzcI7k"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "8fcHC5Ga0S0",
-      "title": "Jon Moxley calls for MAYHEM IN MEXICO at Winter is Coming! | AEW Collision, 12/5/26",
-      "published": "2026-12-06T03:30:33Z",
-      "url": "https://www.youtube.com/watch?v=8fcHC5Ga0S0"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "xLMlMqaVscs",
-      "title": "Mercedes Moné vs AZM - AEW Women's World Championship | AEW Collision, 12/5/26",
-      "published": "2026-12-06T03:25:17Z",
-      "url": "https://www.youtube.com/watch?v=xLMlMqaVscs"
     }
   ]
 }
