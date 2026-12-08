@@ -1,11 +1,18 @@
 {
   "entries": [
     {
-      "promotion": "AEW",
-      "video_id": "-nTcifgr6jw",
-      "title": "EXCLUSIVE: Hear from the 12/5 AEW Collision Continental Classic competitors! | All Elite Wrestling",
-      "published": "2026-12-07T22:00:01Z",
-      "url": "https://www.youtube.com/watch?v=-nTcifgr6jw"
+      "promotion": "WWE",
+      "video_id": "r7hKYufheLY",
+      "title": "There are better ways to get Adam Pearce’s attention than this 😫 #WWERaw",
+      "published": "2026-12-08T01:28:30Z",
+      "url": "https://www.youtube.com/watch?v=r7hKYufheLY"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "IHzEC14QD6A",
+      "title": "946 ATTACKS SETH ROLLINS 🤨 Make it make sense… #WWERaw",
+      "published": "2026-12-08T01:27:52Z",
+      "url": "https://www.youtube.com/watch?v=IHzEC14QD6A"
     },
     {
       "promotion": "AEW",
@@ -57,20 +64,6 @@
       "url": "https://www.youtube.com/watch?v=2vNd4T1OALc"
     },
     {
-      "promotion": "WWE",
-      "video_id": "zb9wHNaeNLI",
-      "title": "Some of these fit so perfectly 😮‍💨🔥🎶",
-      "published": "2026-12-07T18:00:33Z",
-      "url": "https://www.youtube.com/watch?v=zb9wHNaeNLI"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "JLzd7ZCAVLs",
-      "title": "LA Knight made things right almost immediately. Accountable king! YEAH! 👑",
-      "published": "2026-12-07T16:45:23Z",
-      "url": "https://www.youtube.com/watch?v=JLzd7ZCAVLs"
-    },
-    {
       "promotion": "AEW",
       "video_id": "-Di9bFwunn4",
       "title": "Nick Wayne vs The Jet in Continental Classic Gold League Match | AEW Collision, 12/5/26",
@@ -97,6 +90,13 @@
       "title": "What made Athena FURIOUS? | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:35:07Z",
       "url": "https://www.youtube.com/watch?v=lpFR3xzcI7k"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "8fcHC5Ga0S0",
+      "title": "Jon Moxley calls for MAYHEM IN MEXICO at Winter is Coming! | AEW Collision, 12/5/26",
+      "published": "2026-12-06T03:30:33Z",
+      "url": "https://www.youtube.com/watch?v=8fcHC5Ga0S0"
     }
   ]
 }
