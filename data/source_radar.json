@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "8vf1FA_5QEY",
+      "title": "Some are calling it the greatest ejection of ALLLLLLLLLLL TIIIIIIIIMEEEEEE 😏",
+      "published": "2026-12-08T18:45:31Z",
+      "url": "https://www.youtube.com/watch?v=8vf1FA_5QEY"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "bGSsfvJHs64",
+      "title": "That’s a man right there. 😤",
+      "published": "2026-12-08T17:45:08Z",
+      "url": "https://www.youtube.com/watch?v=bGSsfvJHs64"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "HrslyIXm5JE",
+      "title": "doin' everything they can! 🤙",
+      "published": "2026-12-08T17:29:48Z",
+      "url": "https://www.youtube.com/watch?v=HrslyIXm5JE"
+    },
+    {
       "promotion": "AEW",
       "video_id": "69zvYnxXqL4",
       "title": "EXCLUSIVE: Hear from the 12/5 AEW Collision Continental Classic competitors! | All Elite Wrestling",
@@ -50,20 +71,6 @@
       "url": "https://www.youtube.com/watch?v=0JHRcCuWlMs"
     },
     {
-      "promotion": "WWE",
-      "video_id": "tnNmvdrqwVQ",
-      "title": "Becky Lynch continues to play mind games with Roxanne Perez: Raw highlights, Dec. 7, 2026",
-      "published": "2026-12-08T03:19:31Z",
-      "url": "https://www.youtube.com/watch?v=tnNmvdrqwVQ"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "ZWB0FSYWqjU",
-      "title": "Ethan Page targets Chad Gable’s broken nose in contract signing: Raw highlights, Dec. 7, 2026",
-      "published": "2026-12-08T03:06:16Z",
-      "url": "https://www.youtube.com/watch?v=ZWB0FSYWqjU"
-    },
-    {
       "promotion": "AEW",
       "video_id": "rwPBnVUXQiA",
       "title": "Hangman Adam Page | Close Up with Renee Paquette",
@@ -90,13 +97,6 @@
       "title": "Athena picks her moment for PAYBACK! | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:40:33Z",
       "url": "https://www.youtube.com/watch?v=CmISjZu8-SQ"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "lpFR3xzcI7k",
-      "title": "What made Athena FURIOUS? | AEW Collision, 12/5/26",
-      "published": "2026-12-06T03:35:07Z",
-      "url": "https://www.youtube.com/watch?v=lpFR3xzcI7k"
     }
   ]
 }
