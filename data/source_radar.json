@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "69zvYnxXqL4",
+      "title": "EXCLUSIVE: Hear from the 12/5 AEW Collision Continental Classic competitors! | All Elite Wrestling",
+      "published": "2026-12-08T16:00:34Z",
+      "url": "https://www.youtube.com/watch?v=69zvYnxXqL4"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "Tr4NnzWVxCY",
+      "title": "Did Ethan Page cross the line involving Chad Gable’s family? #WWENow",
+      "published": "2026-12-08T15:47:15Z",
+      "url": "https://www.youtube.com/watch?v=Tr4NnzWVxCY"
+    },
+    {
       "promotion": "WWE",
       "video_id": "f9FOSTEha18",
       "title": "Royce Keys and The 946 DOMINATE 10-Man Tag Team Match | Raw Recap: WWE Now",
@@ -50,13 +64,6 @@
       "url": "https://www.youtube.com/watch?v=ZWB0FSYWqjU"
     },
     {
-      "promotion": "WWE",
-      "video_id": "eiBZdZhowxY",
-      "title": "Becky Lynch is getting in Roxanne Perez’s head 👀 #WWERaw",
-      "published": "2026-12-08T03:02:16Z",
-      "url": "https://www.youtube.com/watch?v=eiBZdZhowxY"
-    },
-    {
       "promotion": "AEW",
       "video_id": "rwPBnVUXQiA",
       "title": "Hangman Adam Page | Close Up with Renee Paquette",
@@ -90,13 +97,6 @@
       "title": "What made Athena FURIOUS? | AEW Collision, 12/5/26",
       "published": "2026-12-06T03:35:07Z",
       "url": "https://www.youtube.com/watch?v=lpFR3xzcI7k"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "8fcHC5Ga0S0",
-      "title": "Jon Moxley calls for MAYHEM IN MEXICO at Winter is Coming! | AEW Collision, 12/5/26",
-      "published": "2026-12-06T03:30:33Z",
-      "url": "https://www.youtube.com/watch?v=8fcHC5Ga0S0"
     }
   ]
 }
