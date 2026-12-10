@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "Gq24S3Hhr18",
+      "title": "Tiffany Stratton vs. Chelsea Green | Road to Wrestlepalooza 2026: WWE Playlist",
+      "published": "2026-12-10T13:00:31Z",
+      "url": "https://www.youtube.com/watch?v=Gq24S3Hhr18"
+    },
+    {
       "promotion": "AEW",
       "video_id": "D76uU4AcZyY",
       "title": "Hangman Page vs Ricochet in Continental Classic Blue League Match | AEW Winter is Coming 2026",
@@ -90,13 +97,6 @@
       "title": "Think he secured the W after that spinebuster alone… 😮‍💨",
       "published": "2026-12-09T18:34:14Z",
       "url": "https://www.youtube.com/watch?v=9VAvupvol00"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "EkbKp-ev6-M",
-      "title": "Pre-Fight Press Conference: Fury vs. Joshua on Netflix",
-      "published": "2026-12-09T16:55:26Z",
-      "url": "https://www.youtube.com/watch?v=EkbKp-ev6-M"
     }
   ]
 }
