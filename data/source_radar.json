@@ -2,6 +2,27 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "cFSqeuGHy7E",
+      "title": "Road to NXT TLC: Tables, Ladders & Chairs",
+      "published": "2026-12-11T00:36:50Z",
+      "url": "https://www.youtube.com/watch?v=cFSqeuGHy7E"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "oESugRM8oOI",
+      "title": "The Toni Storm Tapes | Episode 3 Trailer",
+      "published": "2026-12-11T00:00:15Z",
+      "url": "https://www.youtube.com/watch?v=oESugRM8oOI"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "ckwhCg6D7TA",
+      "title": "Will tensions rise before Wrestlepalooza?: WWE Now, Dec. 11, 2026",
+      "published": "2026-12-10T22:45:17Z",
+      "url": "https://www.youtube.com/watch?v=ckwhCg6D7TA"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "FWbH9D1s0Ds",
       "title": "Michael Cole was not impressed with Cory Graves 😂",
       "published": "2026-12-10T22:00:12Z",
@@ -43,20 +64,6 @@
       "url": "https://www.youtube.com/watch?v=W6wHqJ7P_2w"
     },
     {
-      "promotion": "WWE",
-      "video_id": "btOvbkw-8lU",
-      "title": "Cruz Montana brutalizes Tavion Heights: WWE Main Event highlights, Dec. 9, 2026",
-      "published": "2026-12-10T19:00:22Z",
-      "url": "https://www.youtube.com/watch?v=btOvbkw-8lU"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "tuRFzJk9YPc",
-      "title": "Chelsea Green has got the momentum 😤 🫡",
-      "published": "2026-12-10T19:00:17Z",
-      "url": "https://www.youtube.com/watch?v=tuRFzJk9YPc"
-    },
-    {
       "promotion": "AEW",
       "video_id": "xrhrD1OyosU",
       "title": "mercedes moné goes SWINGIN' 🙌",
@@ -90,13 +97,6 @@
       "title": "The Dangerous New Level throw down the gauntlet for Saturday night | AEW Winter is Coming 2026",
       "published": "2026-12-10T04:10:03Z",
       "url": "https://www.youtube.com/watch?v=PcBBOcnKAwU"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "MPGhRCvLuZE",
-      "title": "TAG TEAM PARTNERS COLLIDE! Brody King vs Bandido in C2 Blue League Match | AEW Winter is Coming 2026",
-      "published": "2026-12-10T04:05:29Z",
-      "url": "https://www.youtube.com/watch?v=MPGhRCvLuZE"
     }
   ]
 }
