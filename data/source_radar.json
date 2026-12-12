@@ -2,10 +2,24 @@
   "entries": [
     {
       "promotion": "AEW",
+      "video_id": "GUUq9Zvq4YY",
+      "title": "take 'em for a spin!",
+      "published": "2026-12-12T16:49:05Z",
+      "url": "https://www.youtube.com/watch?v=GUUq9Zvq4YY"
+    },
+    {
+      "promotion": "AEW",
       "video_id": "W3FKaZ-pOD0",
       "title": "GREATEST Matches of Worlds End! | AEW Timelines",
       "published": "2026-12-12T16:30:06Z",
       "url": "https://www.youtube.com/watch?v=W3FKaZ-pOD0"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "RL05iATQo5o",
+      "title": "Full Wrestlepalooza: Perth highlights",
+      "published": "2026-12-12T16:20:06Z",
+      "url": "https://www.youtube.com/watch?v=RL05iATQo5o"
     },
     {
       "promotion": "WWE",
@@ -57,13 +71,6 @@
       "url": "https://www.youtube.com/watch?v=593rD94gkzI"
     },
     {
-      "promotion": "WWE",
-      "video_id": "s16g6AKtHD8",
-      "title": "We know who Perth is rooting for in the main event 🔊 #Wrestlepalooza",
-      "published": "2026-12-12T14:39:22Z",
-      "url": "https://www.youtube.com/watch?v=s16g6AKtHD8"
-    },
-    {
       "promotion": "AEW",
       "video_id": "i2e6dCUXsVI",
       "title": "spanish 101 with professor callis 🎤",
@@ -90,13 +97,6 @@
       "title": "The Toni Storm Tapes | Episode 3 Trailer",
       "published": "2026-12-11T00:00:15Z",
       "url": "https://www.youtube.com/watch?v=oESugRM8oOI"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "xrhrD1OyosU",
-      "title": "mercedes moné goes SWINGIN' 🙌",
-      "published": "2026-12-10T17:00:20Z",
-      "url": "https://www.youtube.com/watch?v=xrhrD1OyosU"
     }
   ]
 }
