@@ -2,6 +2,20 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "sJIR2DGzwrY",
+      "title": "John Cena Classic Cold Open | Narrated by John Cena",
+      "published": "2026-12-14T21:16:44Z",
+      "url": "https://www.youtube.com/watch?v=sJIR2DGzwrY"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "m-A5G5RqQcY",
+      "title": "AEW Worlds End Buy In LIVE 12/19/26 at 7pm ET / 6pm CT / 4pm PT",
+      "published": "2026-12-14T19:20:11Z",
+      "url": "https://www.youtube.com/watch?v=m-A5G5RqQcY"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "R07Q5vVckPM",
       "title": "Full Raw highlights: Dec. 7, 2026",
       "published": "2026-12-14T19:00:31Z",
@@ -57,13 +71,6 @@
       "url": "https://www.youtube.com/watch?v=dhUJRBlVU1M"
     },
     {
-      "promotion": "WWE",
-      "video_id": "bGZ4oMYNcig",
-      "title": "The 946 take out Seth Rollins and Rey Mysterio: Raw highlights, Dec. 14, 2026",
-      "published": "2026-12-14T14:05:57Z",
-      "url": "https://www.youtube.com/watch?v=bGZ4oMYNcig"
-    },
-    {
       "promotion": "AEW",
       "video_id": "Jwbhw1h-hn8",
       "title": "MJF's Most RUTHLESS Moments | AEW Top 10",
@@ -90,13 +97,6 @@
       "title": "Ilja Dragunov vs Josh Alexander - AEW National Championship | AEW Winter is Coming 2026",
       "published": "2026-12-13T03:50:11Z",
       "url": "https://www.youtube.com/watch?v=o89DhZki0yo"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "d-QiNeZtUCA",
-      "title": "Queen Aminata & Thunder Rosa vs VertVixen & Candela | AEW Winter is Coming 2026",
-      "published": "2026-12-13T03:45:21Z",
-      "url": "https://www.youtube.com/watch?v=d-QiNeZtUCA"
     }
   ]
 }
