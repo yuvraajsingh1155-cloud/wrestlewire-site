@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "9RQUV_6_Pn8",
+      "title": "Best of AEW Ladder Matches 🪜",
+      "published": "2026-12-16T19:00:09Z",
+      "url": "https://www.youtube.com/watch?v=9RQUV_6_Pn8"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "bEkR8hfjaoE",
+      "title": "darby's in trouble 😬",
+      "published": "2026-12-16T18:27:02Z",
+      "url": "https://www.youtube.com/watch?v=bEkR8hfjaoE"
+    },
+    {
       "promotion": "WWE",
       "video_id": "5j6fdn31tfI",
       "title": "LA Knight & AJ revisit their WrestleMania media brawl: The AJ Styles Podcast",
@@ -83,20 +97,6 @@
       "title": "FULL MATCH: \"Timeless\" Toni Storm vs Riho - AEW Women's World Championship | AEW Worlds End 2023",
       "published": "2026-12-15T05:00:02Z",
       "url": "https://www.youtube.com/watch?v=AGCBHEqPHjU"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "_H5rHhryg4Y",
-      "title": "nick wayne mogs mox in mexico 😮‍💨😤",
-      "published": "2026-12-15T01:16:30Z",
-      "url": "https://www.youtube.com/watch?v=_H5rHhryg4Y"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "anSqGpPhZM8",
-      "title": "FULL MATCH: Samoa Joe vs Eddie Kingston - AEW World Championship | AEW Dynamite, 12/10/25",
-      "published": "2026-12-14T23:00:06Z",
-      "url": "https://www.youtube.com/watch?v=anSqGpPhZM8"
     }
   ]
 }
