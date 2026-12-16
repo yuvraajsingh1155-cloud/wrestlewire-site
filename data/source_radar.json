@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "xbPj7SO1gww",
+      "title": "FULL MATCH: Mercedes Moné vs Marina Shafir - AEW Women's World Championship | AEW Full Gear 2026",
+      "published": "2026-12-16T11:00:30Z",
+      "url": "https://www.youtube.com/watch?v=xbPj7SO1gww"
+    },
+    {
       "promotion": "WWE",
       "video_id": "3Jfs0KtOr7Q",
       "title": "BREAKING: IYO SKY attacked at WWE Performance Center",
@@ -90,13 +97,6 @@
       "title": "FULL MATCH: Samoa Joe vs Eddie Kingston - AEW World Championship | AEW Dynamite, 12/10/25",
       "published": "2026-12-14T23:00:06Z",
       "url": "https://www.youtube.com/watch?v=anSqGpPhZM8"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "m-A5G5RqQcY",
-      "title": "AEW Worlds End Buy In LIVE 12/19/26 at 7pm ET / 6pm CT / 4pm PT",
-      "published": "2026-12-14T19:20:11Z",
-      "url": "https://www.youtube.com/watch?v=m-A5G5RqQcY"
     }
   ]
 }
