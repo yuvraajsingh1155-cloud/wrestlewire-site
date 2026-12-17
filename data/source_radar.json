@@ -2,6 +2,20 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "kwrN7Ks0Jb0",
+      "title": "Rey Mysterio said his final goodbyes to New Zealand 🥹 🇳🇿",
+      "published": "2026-12-17T16:22:43Z",
+      "url": "https://www.youtube.com/watch?v=kwrN7Ks0Jb0"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "D0dIq_e73Bw",
+      "title": "Worlds End WILDEST Moments | AEW Top 10",
+      "published": "2026-12-17T16:00:33Z",
+      "url": "https://www.youtube.com/watch?v=D0dIq_e73Bw"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "kut5L3rmuxE",
       "title": "Top 10 Worlds Collide: Doomsday moments: WWE Top 10, Dec. 15, 2026",
       "published": "2026-12-17T15:00:23Z",
@@ -78,25 +92,11 @@
       "url": "https://www.youtube.com/watch?v=HdMv5UHtz7Q"
     },
     {
-      "promotion": "AEW",
-      "video_id": "uKNXUcLwnWo",
-      "title": "The Motor City Machine Guns want MORE from the Young Bucks at Worlds End! | AEW Collision, 12/16/26",
-      "published": "2026-12-17T07:15:33Z",
-      "url": "https://www.youtube.com/watch?v=uKNXUcLwnWo"
-    },
-    {
       "promotion": "WWE",
       "video_id": "Q_wlD_xSRSM",
       "title": "Full Worlds Collide: Doomsday highlights: Dec. 16, 2026",
       "published": "2026-12-17T03:45:39Z",
       "url": "https://www.youtube.com/watch?v=Q_wlD_xSRSM"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "KbHo8xhr5p4",
-      "title": "Cody Rhodes vs. El Grande Americano vs. Tony D’Angelo: Worlds Collide: Doomsday highlights",
-      "published": "2026-12-17T03:30:32Z",
-      "url": "https://www.youtube.com/watch?v=KbHo8xhr5p4"
     }
   ]
 }
