@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "WrTxMllHUf4",
+      "title": "Penta’s 2026 wrap-up: WWE Playlist",
+      "published": "2026-12-17T13:00:21Z",
+      "url": "https://www.youtube.com/watch?v=WrTxMllHUf4"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "Mi-bztgn1WM",
+      "title": "FULL MATCH: Team Mercedes Moné vs Team Toni Storm | AEW Dynamite, 12/17/25",
+      "published": "2026-12-17T12:00:30Z",
+      "url": "https://www.youtube.com/watch?v=Mi-bztgn1WM"
+    },
+    {
       "promotion": "AEW",
       "video_id": "cCkclrTZKU4",
       "title": "The night ends in CHAOS days before Worlds End! | AEW Collision, 12/16/26",
@@ -50,13 +64,6 @@
       "url": "https://www.youtube.com/watch?v=uKNXUcLwnWo"
     },
     {
-      "promotion": "AEW",
-      "video_id": "LXgCFuCgVUk",
-      "title": "Ilja Dragunov & The Dangerous New Level get PUNISHED! | AEW Collision, 12/16/26",
-      "published": "2026-12-17T07:10:39Z",
-      "url": "https://www.youtube.com/watch?v=LXgCFuCgVUk"
-    },
-    {
       "promotion": "WWE",
       "video_id": "Q_wlD_xSRSM",
       "title": "Full Worlds Collide: Doomsday highlights: Dec. 16, 2026",
@@ -90,13 +97,6 @@
       "title": "El Grande Americano is just showing off 😮‍💨",
       "published": "2026-12-17T03:14:22Z",
       "url": "https://www.youtube.com/watch?v=RdnskdLXylA"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "UXRZGD5pP20",
-      "title": "Cody Rhodes is taking control of this match! #WorldsCollide",
-      "published": "2026-12-17T03:11:16Z",
-      "url": "https://www.youtube.com/watch?v=UXRZGD5pP20"
     }
   ]
 }
