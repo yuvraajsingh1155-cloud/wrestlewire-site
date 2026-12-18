@@ -2,6 +2,13 @@
   "entries": [
     {
       "promotion": "AEW",
+      "video_id": "fBsSXKNWKwM",
+      "title": "Everything You Need To Know About AEW Worlds End 2026",
+      "published": "2026-12-18T02:00:33Z",
+      "url": "https://www.youtube.com/watch?v=fBsSXKNWKwM"
+    },
+    {
+      "promotion": "AEW",
       "video_id": "5wU9j4bZHtc",
       "title": "The Toni Storm Tapes | Episode 4 Trailer",
       "published": "2026-12-18T00:00:30Z",
@@ -90,13 +97,6 @@
       "title": "The night ends in CHAOS days before Worlds End! | AEW Collision, 12/16/26",
       "published": "2026-12-17T07:30:07Z",
       "url": "https://www.youtube.com/watch?v=6hMMlPAKQUw"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "Vl0uZLICfW0",
-      "title": "Bandido vs Switchblade Jay White in Continental Classic Blue League Match | AEW Collision, 12/16/26",
-      "published": "2026-12-17T07:25:04Z",
-      "url": "https://www.youtube.com/watch?v=Vl0uZLICfW0"
     }
   ]
 }
