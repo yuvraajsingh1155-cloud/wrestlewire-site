@@ -2,6 +2,20 @@
   "entries": [
     {
       "promotion": "AEW",
+      "video_id": "N4JCdEmEqK8",
+      "title": "The Toni Storm Tapes | Episode 4: CINEMA",
+      "published": "2026-12-18T15:00:16Z",
+      "url": "https://www.youtube.com/watch?v=N4JCdEmEqK8"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "OpKQ37Tw9jY",
+      "title": "FULL MATCH: Rey Fenix vs. Jack Cartwheel vs. Mini Vikingo vs. Nathan Frazer: AAA TripleMania 34",
+      "published": "2026-12-18T14:00:17Z",
+      "url": "https://www.youtube.com/watch?v=OpKQ37Tw9jY"
+    },
+    {
+      "promotion": "AEW",
       "video_id": "5z5iRNAsdHQ",
       "title": "FULL MATCH: Darby Allin vs Will Ospreay | AEW Dynamite, 12/18/24",
       "published": "2026-12-18T10:00:16Z",
@@ -71,13 +85,6 @@
       "url": "https://www.youtube.com/watch?v=F1Ycwi6sDi0"
     },
     {
-      "promotion": "WWE",
-      "video_id": "kwrN7Ks0Jb0",
-      "title": "Rey Mysterio said his final goodbyes to New Zealand 🥹 🇳🇿",
-      "published": "2026-12-17T16:22:43Z",
-      "url": "https://www.youtube.com/watch?v=kwrN7Ks0Jb0"
-    },
-    {
       "promotion": "AEW",
       "video_id": "D0dIq_e73Bw",
       "title": "Worlds End WILDEST Moments | AEW Top 10",
@@ -90,13 +97,6 @@
       "title": "FULL MATCH: Team Mercedes Moné vs Team Toni Storm | AEW Dynamite, 12/17/25",
       "published": "2026-12-17T12:00:30Z",
       "url": "https://www.youtube.com/watch?v=Mi-bztgn1WM"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "cCkclrTZKU4",
-      "title": "The night ends in CHAOS days before Worlds End! | AEW Collision, 12/16/26",
-      "published": "2026-12-17T07:30:18Z",
-      "url": "https://www.youtube.com/watch?v=cCkclrTZKU4"
     }
   ]
 }
