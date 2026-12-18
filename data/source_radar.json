@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "5wU9j4bZHtc",
+      "title": "The Toni Storm Tapes | Episode 4 Trailer",
+      "published": "2026-12-18T00:00:30Z",
+      "url": "https://www.youtube.com/watch?v=5wU9j4bZHtc"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "uD0AYzyzCRs",
+      "title": "Top 10 Worlds Collide: Doomsday moments: WWE Top 10, Dec. 15, 2026",
+      "published": "2026-12-17T23:48:47Z",
+      "url": "https://www.youtube.com/watch?v=uD0AYzyzCRs"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "WD22psbAuWI",
+      "title": "Cody Rhodes and LA Knight eliminate Brock Lesnar!",
+      "published": "2026-12-17T22:45:38Z",
+      "url": "https://www.youtube.com/watch?v=WD22psbAuWI"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "GgeTSfXhfkY",
+      "title": "Danhausen was up to his old tricks 😏",
+      "published": "2026-12-17T22:00:36Z",
+      "url": "https://www.youtube.com/watch?v=GgeTSfXhfkY"
+    },
+    {
       "promotion": "WWE",
       "video_id": "MucEolOkZ20",
       "title": "Liv Morgan and Dominik Mysterio are the true power couple 😈",
@@ -43,27 +71,6 @@
       "url": "https://www.youtube.com/watch?v=D0dIq_e73Bw"
     },
     {
-      "promotion": "WWE",
-      "video_id": "kut5L3rmuxE",
-      "title": "Top 10 Worlds Collide: Doomsday moments: WWE Top 10, Dec. 15, 2026",
-      "published": "2026-12-17T15:00:23Z",
-      "url": "https://www.youtube.com/watch?v=kut5L3rmuxE"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "us97Og-BvMw",
-      "title": "WWE Evolve FULL EPISODE: December 16, 2026",
-      "published": "2026-12-17T14:47:42Z",
-      "url": "https://www.youtube.com/watch?v=us97Og-BvMw"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "-hVrnd1Kt_c",
-      "title": "FULL MATCH: 2026 Men's Royal Rumble Match: Royal Rumble 2026",
-      "published": "2026-12-17T14:00:18Z",
-      "url": "https://www.youtube.com/watch?v=-hVrnd1Kt_c"
-    },
-    {
       "promotion": "AEW",
       "video_id": "Mi-bztgn1WM",
       "title": "FULL MATCH: Team Mercedes Moné vs Team Toni Storm | AEW Dynamite, 12/17/25",
@@ -90,13 +97,6 @@
       "title": "Bandido vs Switchblade Jay White in Continental Classic Blue League Match | AEW Collision, 12/16/26",
       "published": "2026-12-17T07:25:04Z",
       "url": "https://www.youtube.com/watch?v=Vl0uZLICfW0"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "l5MxirIN50s",
-      "title": "Bandido vs Switchblade Jay White in Continental Classic Blue League Match | AEW Collision, 12/16/26",
-      "published": "2026-12-17T07:25:02Z",
-      "url": "https://www.youtube.com/watch?v=l5MxirIN50s"
     }
   ]
 }
