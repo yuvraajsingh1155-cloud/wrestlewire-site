@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "8J0gcfaSrks",
+      "title": "Mid-air finishers: WWE Top 10, Dec. 20, 2026",
+      "published": "2026-12-20T13:00:07Z",
+      "url": "https://www.youtube.com/watch?v=8J0gcfaSrks"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "4zoEx9SxmnQ",
+      "title": "Inside the first John Cena Classic: WWE Vlog",
+      "published": "2026-12-20T12:00:09Z",
+      "url": "https://www.youtube.com/watch?v=4zoEx9SxmnQ"
+    },
+    {
       "promotion": "AEW",
       "video_id": "H0eKFP5fFf4",
       "title": "Inside the AEW Worlds End Post Show Media Scrum",
@@ -83,20 +97,6 @@
       "title": "AAA Guerra de Titanes: Dec. 19, 2026",
       "published": "2026-12-20T03:08:44Z",
       "url": "https://www.youtube.com/watch?v=i0BgNowKWjU"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "oF9guFuY96Y",
-      "title": "Jack Cartwheel wins Cruiserweight Title No. 1 Contender’s Match: AAA Guerra de Titanes 2026",
-      "published": "2026-12-20T02:49:48Z",
-      "url": "https://www.youtube.com/watch?v=oF9guFuY96Y"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "cWWNnK4vJL0",
-      "title": "Paige vows revenge for Chelsea Green",
-      "published": "2026-12-19T22:00:31Z",
-      "url": "https://www.youtube.com/watch?v=cWWNnK4vJL0"
     }
   ]
 }
