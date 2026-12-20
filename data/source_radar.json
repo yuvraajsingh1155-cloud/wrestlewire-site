@@ -1,6 +1,69 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "0B0U4P1VsK4",
+      "title": "El Grande Americano vs. Dominik Mysterio | Mega Title Lumberjack Match: AAA Guerra de Titanes 2026",
+      "published": "2026-12-20T03:37:47Z",
+      "url": "https://www.youtube.com/watch?v=0B0U4P1VsK4"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "ZeCTvQv0d94",
+      "title": "Rusev DESTROYS El Grande Americano: AAA Guerra de Titanes 2026 highlights",
+      "published": "2026-12-20T03:30:46Z",
+      "url": "https://www.youtube.com/watch?v=ZeCTvQv0d94"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "ZAO7F7emJbM",
+      "title": "Dorian Roldan to face Rey Mysterio inside a Steel Cage: AAA Guerra de Titanes 2026 highlights",
+      "published": "2026-12-20T03:23:50Z",
+      "url": "https://www.youtube.com/watch?v=ZAO7F7emJbM"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "i0BgNowKWjU",
+      "title": "AAA Guerra de Titanes: Dec. 19, 2026",
+      "published": "2026-12-20T03:08:44Z",
+      "url": "https://www.youtube.com/watch?v=i0BgNowKWjU"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "oF9guFuY96Y",
+      "title": "Jack Cartwheel wins Cruiserweight Title No. 1 Contender’s Match: AAA Guerra de Titanes 2026",
+      "published": "2026-12-20T02:49:48Z",
+      "url": "https://www.youtube.com/watch?v=oF9guFuY96Y"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "kuuD8WEfCro",
+      "title": "Ilja Dragunov vs Hechicero - AEW National Championship | AEW Worlds End 2026 Buy In",
+      "published": "2026-12-20T02:00:24Z",
+      "url": "https://www.youtube.com/watch?v=kuuD8WEfCro"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "6pG53Ci4Qts",
+      "title": "Britt Baker & Persephone get in on the action! | AEW Worlds End 2026 Buy In",
+      "published": "2026-12-20T01:45:01Z",
+      "url": "https://www.youtube.com/watch?v=6pG53Ci4Qts"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "UKVgTBvOh-Y",
+      "title": "Thunder Rosa vs Megan Bayne | AEW Worlds End 2026 Buy In",
+      "published": "2026-12-20T01:30:12Z",
+      "url": "https://www.youtube.com/watch?v=UKVgTBvOh-Y"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "UwRjPiOt0jo",
+      "title": "See who the JOKER in the Casino Battle Royale is! 👀 | AEW Worlds End 2026 Buy In",
+      "published": "2026-12-20T01:15:37Z",
+      "url": "https://www.youtube.com/watch?v=UwRjPiOt0jo"
+    },
+    {
       "promotion": "AEW",
       "video_id": "m-A5G5RqQcY",
       "title": "AEW Worlds End Buy In LIVE 12/19/26 at 6:30pm ET / 5:30pm CT / 3:30pm PT",
@@ -29,74 +92,11 @@
       "url": "https://www.youtube.com/watch?v=8A5WQFG7r6Q"
     },
     {
-      "promotion": "WWE",
-      "video_id": "bSgqfEJaZkM",
-      "title": "Corbin & Cody are far from over!",
-      "published": "2026-12-19T14:30:25Z",
-      "url": "https://www.youtube.com/watch?v=bSgqfEJaZkM"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "4qIaMZqfJfE",
-      "title": "Bloodline breakout performances: WWE Playlist",
-      "published": "2026-12-19T13:00:31Z",
-      "url": "https://www.youtube.com/watch?v=4qIaMZqfJfE"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "GdGzdMqraQg",
-      "title": "EXCLUSIVE: Nia Jax sends menacing message to Tatum Paxley: SmackDown highlights, Dec. 18, 2026",
-      "published": "2026-12-19T04:14:10Z",
-      "url": "https://www.youtube.com/watch?v=GdGzdMqraQg"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "Vx8ai9hbeo4",
-      "title": "Full SmackDown highlights: Dec. 18, 2026",
-      "published": "2026-12-19T04:09:23Z",
-      "url": "https://www.youtube.com/watch?v=Vx8ai9hbeo4"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "ZmxSvURfvMc",
-      "title": "FULL MATCH: Damian Priest captures the U.S. Title from Trick Williams: SmackDown highlights",
-      "published": "2026-12-19T03:50:17Z",
-      "url": "https://www.youtube.com/watch?v=ZmxSvURfvMc"
-    },
-    {
       "promotion": "AEW",
       "video_id": "a8_SIm23p0g",
       "title": "FULL MATCH: Jamie Hayter vs Hikaru Shida - AEW Women's World Championship | AEW Dynamite, 12/21/22",
       "published": "2026-12-19T02:00:07Z",
       "url": "https://www.youtube.com/watch?v=a8_SIm23p0g"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "HnQNS1WGo0M",
-      "title": "he found out 😬",
-      "published": "2026-12-18T20:00:37Z",
-      "url": "https://www.youtube.com/watch?v=HnQNS1WGo0M"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "H0eKFP5fFf4",
-      "title": "AEW Worlds End Post Show Media Scrum | 12/19/26",
-      "published": "2026-12-18T18:11:45Z",
-      "url": "https://www.youtube.com/watch?v=H0eKFP5fFf4"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "5MBDIf9cZRM",
-      "title": "EXCLUSIVE: Hear from the Continental Classic competitors ahead of AEW Worlds End",
-      "published": "2026-12-18T17:30:18Z",
-      "url": "https://www.youtube.com/watch?v=5MBDIf9cZRM"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "bvyud_6po9U",
-      "title": "okada with the zinger on mick foley 😅",
-      "published": "2026-12-18T17:00:17Z",
-      "url": "https://www.youtube.com/watch?v=bvyud_6po9U"
     }
   ]
 }
