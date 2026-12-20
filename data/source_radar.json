@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "m-A5G5RqQcY",
+      "title": "AEW Worlds End Buy In LIVE 12/19/26 at 6:30pm ET / 5:30pm CT / 3:30pm PT",
+      "published": "2026-12-20T01:05:51Z",
+      "url": "https://www.youtube.com/watch?v=m-A5G5RqQcY"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "cWWNnK4vJL0",
+      "title": "Paige vows revenge for Chelsea Green",
+      "published": "2026-12-19T22:00:31Z",
+      "url": "https://www.youtube.com/watch?v=cWWNnK4vJL0"
+    },
+    {
       "promotion": "WWE",
       "video_id": "GHGSmDrZBeg",
       "title": "Top 10 SmackDown moments: WWE Top 10, Dec. 18, 2026",
@@ -50,13 +64,6 @@
       "url": "https://www.youtube.com/watch?v=ZmxSvURfvMc"
     },
     {
-      "promotion": "WWE",
-      "video_id": "CTK_pwb5e8I",
-      "title": "We are all in shock 😱",
-      "published": "2026-12-19T03:16:00Z",
-      "url": "https://www.youtube.com/watch?v=CTK_pwb5e8I"
-    },
-    {
       "promotion": "AEW",
       "video_id": "a8_SIm23p0g",
       "title": "FULL MATCH: Jamie Hayter vs Hikaru Shida - AEW Women's World Championship | AEW Dynamite, 12/21/22",
@@ -90,13 +97,6 @@
       "title": "okada with the zinger on mick foley 😅",
       "published": "2026-12-18T17:00:17Z",
       "url": "https://www.youtube.com/watch?v=bvyud_6po9U"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "N4JCdEmEqK8",
-      "title": "The Toni Storm Tapes | Episode 4: CINEMA",
-      "published": "2026-12-18T15:00:16Z",
-      "url": "https://www.youtube.com/watch?v=N4JCdEmEqK8"
     }
   ]
 }
