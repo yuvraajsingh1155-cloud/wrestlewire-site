@@ -2,6 +2,20 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "3KX_X3J-Q_c",
+      "title": "Nathan Frazier gave his ALL against Gunther! 🙌",
+      "published": "2026-12-20T15:25:37Z",
+      "url": "https://www.youtube.com/watch?v=3KX_X3J-Q_c"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "JuuYDb98xnw",
+      "title": "FULL MATCH: 2026 Women's Royal Rumble Match: Royal Rumble 2026",
+      "published": "2026-12-20T14:00:31Z",
+      "url": "https://www.youtube.com/watch?v=JuuYDb98xnw"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "8J0gcfaSrks",
       "title": "Mid-air finishers: WWE Top 10, Dec. 20, 2026",
       "published": "2026-12-20T13:00:07Z",
@@ -83,20 +97,6 @@
       "title": "Rusev DESTROYS El Grande Americano: AAA Guerra de Titanes 2026 highlights",
       "published": "2026-12-20T03:30:46Z",
       "url": "https://www.youtube.com/watch?v=ZeCTvQv0d94"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "ZAO7F7emJbM",
-      "title": "Dorian Roldan to face Rey Mysterio inside a Steel Cage: AAA Guerra de Titanes 2026 highlights",
-      "published": "2026-12-20T03:23:50Z",
-      "url": "https://www.youtube.com/watch?v=ZAO7F7emJbM"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "i0BgNowKWjU",
-      "title": "AAA Guerra de Titanes: Dec. 19, 2026",
-      "published": "2026-12-20T03:08:44Z",
-      "url": "https://www.youtube.com/watch?v=i0BgNowKWjU"
     }
   ]
 }
