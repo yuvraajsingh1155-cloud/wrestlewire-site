@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "yVeWwVK07Gw",
+      "title": "because he's a WIZARD!!",
+      "published": "2026-12-21T15:24:07Z",
+      "url": "https://www.youtube.com/watch?v=yVeWwVK07Gw"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "7JTjn9FFVOU",
+      "title": "AEW Revolution Rally at SoFi Stadium | 12/21/26, Los Angeles, CA",
+      "published": "2026-12-21T15:14:43Z",
+      "url": "https://www.youtube.com/watch?v=7JTjn9FFVOU"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "1DbTjAgCjIo",
+      "title": "FULL MATCH: CM Punk vs. Roman Reigns | World Heavyweight Title Match: WrestleMania 42",
+      "published": "2026-12-21T14:00:03Z",
+      "url": "https://www.youtube.com/watch?v=1DbTjAgCjIo"
+    },
+    {
       "promotion": "WWE",
       "video_id": "j18N5bZzI-I",
       "title": "Royce Keys & The 946's 2026 wrap-up: WWE Playlist",
@@ -50,13 +71,6 @@
       "url": "https://www.youtube.com/watch?v=JuuYDb98xnw"
     },
     {
-      "promotion": "WWE",
-      "video_id": "8J0gcfaSrks",
-      "title": "Mid-air finishers: WWE Top 10, Dec. 20, 2026",
-      "published": "2026-12-20T13:00:07Z",
-      "url": "https://www.youtube.com/watch?v=8J0gcfaSrks"
-    },
-    {
       "promotion": "AEW",
       "video_id": "H0eKFP5fFf4",
       "title": "AEW Worlds End Post Show Media Scrum | 12/19/26",
@@ -83,20 +97,6 @@
       "title": "Jon Moxley vs Hangman Page - Continental Classic FINAL! | AEW Worlds End 2026",
       "published": "2026-12-20T07:05:07Z",
       "url": "https://www.youtube.com/watch?v=BX8pzhwjrx8"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "zNxusb8rQaA",
-      "title": "It's a WILD THING for Jon Moxley at Worlds End 2026!",
-      "published": "2026-12-20T07:00:26Z",
-      "url": "https://www.youtube.com/watch?v=zNxusb8rQaA"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "INr7dToEp1I",
-      "title": "The New Level and the Young Bucks meet backstage! | AEW Worlds End 2026",
-      "published": "2026-12-20T06:55:31Z",
-      "url": "https://www.youtube.com/watch?v=INr7dToEp1I"
     }
   ]
 }
