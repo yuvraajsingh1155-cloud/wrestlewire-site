@@ -2,17 +2,45 @@
   "entries": [
     {
       "promotion": "AEW",
+      "video_id": "7JTjn9FFVOU",
+      "title": "AEW Revolution Rally at SoFi Stadium | 12/21/26, Los Angeles, CA",
+      "published": "2026-12-21T18:48:10Z",
+      "url": "https://www.youtube.com/watch?v=7JTjn9FFVOU"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "LYhuusET8HE",
+      "title": "Full John Cena Classic highlights",
+      "published": "2026-12-21T18:00:39Z",
+      "url": "https://www.youtube.com/watch?v=LYhuusET8HE"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "PdRIxrv6baM",
+      "title": "⏪2026: Roman Reigns viciously attacks a vulnerable CM Punk",
+      "published": "2026-12-21T17:30:16Z",
+      "url": "https://www.youtube.com/watch?v=PdRIxrv6baM"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "enFJjKJjEe4",
+      "title": "EXCLUSIVE: Hangman Page & Orange Cassidy address Continental Classic Semifinals at AEW Worlds End",
+      "published": "2026-12-21T16:00:28Z",
+      "url": "https://www.youtube.com/watch?v=enFJjKJjEe4"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "rwc2DKfdPHQ",
+      "title": "Zilla’s special moment with John Cena",
+      "published": "2026-12-21T16:00:25Z",
+      "url": "https://www.youtube.com/watch?v=rwc2DKfdPHQ"
+    },
+    {
+      "promotion": "AEW",
       "video_id": "yVeWwVK07Gw",
       "title": "because he's a WIZARD!!",
       "published": "2026-12-21T15:24:07Z",
       "url": "https://www.youtube.com/watch?v=yVeWwVK07Gw"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "7JTjn9FFVOU",
-      "title": "AEW Revolution Rally at SoFi Stadium | 12/21/26, Los Angeles, CA",
-      "published": "2026-12-21T15:14:43Z",
-      "url": "https://www.youtube.com/watch?v=7JTjn9FFVOU"
     },
     {
       "promotion": "WWE",
@@ -50,27 +78,6 @@
       "url": "https://www.youtube.com/watch?v=jxhlcEul2EY"
     },
     {
-      "promotion": "WWE",
-      "video_id": "vEwkgdtMH3U",
-      "title": "Je’Von Evans goes sneaker shopping and searches for new fit: WWE Day Off",
-      "published": "2026-12-20T16:00:38Z",
-      "url": "https://www.youtube.com/watch?v=vEwkgdtMH3U"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "3KX_X3J-Q_c",
-      "title": "Nathan Frazier gave his ALL against Gunther! 🙌",
-      "published": "2026-12-20T15:25:37Z",
-      "url": "https://www.youtube.com/watch?v=3KX_X3J-Q_c"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "JuuYDb98xnw",
-      "title": "FULL MATCH: 2026 Women's Royal Rumble Match: Royal Rumble 2026",
-      "published": "2026-12-20T14:00:31Z",
-      "url": "https://www.youtube.com/watch?v=JuuYDb98xnw"
-    },
-    {
       "promotion": "AEW",
       "video_id": "H0eKFP5fFf4",
       "title": "AEW Worlds End Post Show Media Scrum | 12/19/26",
@@ -90,13 +97,6 @@
       "title": "Kyle Fletcher's Entrance at AEW Worlds End 2026",
       "published": "2026-12-20T07:10:24Z",
       "url": "https://www.youtube.com/watch?v=AGzB8G2sxoQ"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "BX8pzhwjrx8",
-      "title": "Jon Moxley vs Hangman Page - Continental Classic FINAL! | AEW Worlds End 2026",
-      "published": "2026-12-20T07:05:07Z",
-      "url": "https://www.youtube.com/watch?v=BX8pzhwjrx8"
     }
   ]
 }
