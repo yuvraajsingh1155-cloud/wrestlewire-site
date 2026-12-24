@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "X0t77NzLG5s",
+      "title": "orange cassidy vs REFEREE?! 🫢",
+      "published": "2026-12-23T22:30:31Z",
+      "url": "https://www.youtube.com/watch?v=X0t77NzLG5s"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "X4Re4oS3Xs4",
+      "title": "Top 10 WWE NXT moments: WWE Top 10, Dec. 22, 2026",
+      "published": "2026-12-23T20:00:17Z",
+      "url": "https://www.youtube.com/watch?v=X4Re4oS3Xs4"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "avlDymwXoDQ",
+      "title": "Lola Vice has her eye on the #ICTitle 😤",
+      "published": "2026-12-23T19:00:39Z",
+      "url": "https://www.youtube.com/watch?v=avlDymwXoDQ"
+    },
+    {
       "promotion": "WWE",
       "video_id": "6E9c4km1upU",
       "title": "Lucien and Bronco put a stop to that real quick 👊",
@@ -50,25 +71,11 @@
       "url": "https://www.youtube.com/watch?v=MsdWgzbLPJ0"
     },
     {
-      "promotion": "WWE",
-      "video_id": "3XvxRj0xn58",
-      "title": "FULL MATCH: Sami Zayn vs. CM Punk | Undisputed WWE Title Match: Raw, July 6, 2026",
-      "published": "2026-12-23T14:00:19Z",
-      "url": "https://www.youtube.com/watch?v=3XvxRj0xn58"
-    },
-    {
       "promotion": "AEW",
       "video_id": "j4BrvEoyKa4",
       "title": "FULL MATCH: $300,000 Three Kings Christmas Casino Trios Royale | AEW Holiday Bash 2022",
       "published": "2026-12-23T10:00:04Z",
       "url": "https://www.youtube.com/watch?v=j4BrvEoyKa4"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "8dXui-6fCvo",
-      "title": "Who’s next for Kendal Grey? 👀 #WWENXT",
-      "published": "2026-12-23T03:13:42Z",
-      "url": "https://www.youtube.com/watch?v=8dXui-6fCvo"
     },
     {
       "promotion": "AEW",
@@ -90,13 +97,6 @@
       "title": "FULL MATCH: Orange Cassidy vs Adam Cole | AEW Dynamite, 12/22/21",
       "published": "2026-12-22T10:00:39Z",
       "url": "https://www.youtube.com/watch?v=-KDh_8r0kGI"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "Q84UDmJ9Wzo",
-      "title": "the mox speech EVERYBODY is talking about 🎤",
-      "published": "2026-12-21T23:30:23Z",
-      "url": "https://www.youtube.com/watch?v=Q84UDmJ9Wzo"
     }
   ]
 }
