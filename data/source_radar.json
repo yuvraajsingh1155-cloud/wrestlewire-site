@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "promotion": "WWE",
+      "video_id": "1HP5Rb6c-Ag",
+      "title": "Danhausen’s Very Nice, Very Naughty SmackDown: WWE Now, Dec. 25, 2026",
+      "published": "2026-12-25T05:01:25Z",
+      "url": "https://www.youtube.com/watch?v=1HP5Rb6c-Ag"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "BkPVPOs5tbc",
+      "title": "'Twas the Night Before Christmas, read by your AEW favorites! 🎄",
+      "published": "2026-12-25T02:52:48Z",
+      "url": "https://www.youtube.com/watch?v=BkPVPOs5tbc"
+    },
+    {
       "promotion": "AEW",
       "video_id": "gnZEAKWdezA",
       "title": "The Toni Storm Tapes | Episode 5 Trailer",
@@ -78,25 +92,11 @@
       "url": "https://www.youtube.com/watch?v=uA2lQCPayLM"
     },
     {
-      "promotion": "WWE",
-      "video_id": "5i6efRGrid0",
-      "title": "⏪ 2026: When Seth Rollins was revealed to be the masked man at #EliminationChamber! 👀",
-      "published": "2026-12-24T15:00:38Z",
-      "url": "https://www.youtube.com/watch?v=5i6efRGrid0"
-    },
-    {
       "promotion": "AEW",
       "video_id": "DrtTWfo64fQ",
       "title": "FULL MATCH: Riho vs Saraya | AEW Dynamite, 12/20/23",
       "published": "2026-12-24T12:00:08Z",
       "url": "https://www.youtube.com/watch?v=DrtTWfo64fQ"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "WynX-2LGI2k",
-      "title": "EXCLUSIVE: Mustafa Ali addresses AEW debut! | AEW Dynamite Holiday Bash 2026",
-      "published": "2026-12-24T09:00:29Z",
-      "url": "https://www.youtube.com/watch?v=WynX-2LGI2k"
     }
   ]
 }
