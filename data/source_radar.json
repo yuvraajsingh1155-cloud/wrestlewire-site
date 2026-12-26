@@ -2,6 +2,34 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "AAAofOZGhv8",
+      "title": "Undisputed WWE Champion Sami Zayn wants Cody Rhodes to know SmackDown is HIS show now! 👀",
+      "published": "2026-12-26T01:15:56Z",
+      "url": "https://www.youtube.com/watch?v=AAAofOZGhv8"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "cWbcMx4ezyw",
+      "title": "A special message from Cody Rhodes... HAPPY HOLIDAYS! 🎁",
+      "published": "2026-12-26T01:13:24Z",
+      "url": "https://www.youtube.com/watch?v=cWbcMx4ezyw"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "4Oza4E6B08I",
+      "title": "Sami Zayn resents Cody Rhodes wishing everyone Merry Christmas: SmackDown highlights, Dec. 25, 2026",
+      "published": "2026-12-26T01:11:55Z",
+      "url": "https://www.youtube.com/watch?v=4Oza4E6B08I"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "wuJqdQXdu4s",
+      "title": "Danhausen does last-minute shopping before Street Fight: SmackDown highlights, Dec. 25, 2026",
+      "published": "2026-12-26T01:02:16Z",
+      "url": "https://www.youtube.com/watch?v=wuJqdQXdu4s"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "MaekFpdWVnA",
       "title": "John Cena makes special announcement and Oba Femi returns Jan. 11 on Raw",
       "published": "2026-12-25T18:00:17Z",
@@ -36,32 +64,11 @@
       "url": "https://www.youtube.com/watch?v=JuJbLxzZj24"
     },
     {
-      "promotion": "WWE",
-      "video_id": "5Rm_XfgKaJw",
-      "title": "FULL MATCH: Oba Femi vs. Brock Lesnar | Hell in a Cell Match: SummerSlam 2026",
-      "published": "2026-12-25T14:00:32Z",
-      "url": "https://www.youtube.com/watch?v=5Rm_XfgKaJw"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "yzm6dy3r0RE",
-      "title": "Wildest brawls of 2026: WWE Playlist",
-      "published": "2026-12-25T13:00:14Z",
-      "url": "https://www.youtube.com/watch?v=yzm6dy3r0RE"
-    },
-    {
       "promotion": "AEW",
       "video_id": "ttd-va5cN9o",
       "title": "FULL MATCH: Ilja Dragunov vs Hechicero - AEW National Championship | AEW Worlds End 2026 Buy In",
       "published": "2026-12-25T12:00:25Z",
       "url": "https://www.youtube.com/watch?v=ttd-va5cN9o"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "1HP5Rb6c-Ag",
-      "title": "Danhausen’s Very Nice, Very Naughty SmackDown: WWE Now, Dec. 25, 2026",
-      "published": "2026-12-25T05:01:25Z",
-      "url": "https://www.youtube.com/watch?v=1HP5Rb6c-Ag"
     },
     {
       "promotion": "AEW",
@@ -90,13 +97,6 @@
       "title": "all elite ALI!",
       "published": "2026-12-24T20:30:37Z",
       "url": "https://www.youtube.com/watch?v=B0waew1_6CA"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "nMTlAbg_USo",
-      "title": "Who’s the best gift wrapper in WWE? 🎁🎄",
-      "published": "2026-12-24T19:00:17Z",
-      "url": "https://www.youtube.com/watch?v=nMTlAbg_USo"
     }
   ]
 }
