@@ -2,6 +2,20 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "85oHVMiixfE",
+      "title": "⏪ 2026: When Paige made her WWE return and shocked us all! 😤",
+      "published": "2026-12-26T15:00:26Z",
+      "url": "https://www.youtube.com/watch?v=85oHVMiixfE"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "meW8uVVJcNk",
+      "title": "The Casino Battle Royale for an AEW World Championship Match! | AEW Worlds End 2026 Buy In",
+      "published": "2026-12-26T13:00:38Z",
+      "url": "https://www.youtube.com/watch?v=meW8uVVJcNk"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "01Z4v5IFNQ0",
       "title": "Full SmackDown highlights: Dec. 25, 2026",
       "published": "2026-12-26T03:10:35Z",
@@ -50,13 +64,6 @@
       "url": "https://www.youtube.com/watch?v=HLopmozCjWY"
     },
     {
-      "promotion": "WWE",
-      "video_id": "pLSZrTV4bJU",
-      "title": "Attack of the Minihausens!",
-      "published": "2026-12-26T02:52:22Z",
-      "url": "https://www.youtube.com/watch?v=pLSZrTV4bJU"
-    },
-    {
       "promotion": "AEW",
       "video_id": "JuJbLxzZj24",
       "title": "The Toni Storm Tapes | Episode 5: DEATH",
@@ -90,13 +97,6 @@
       "title": "next aew world champ? 👀",
       "published": "2026-12-24T23:30:18Z",
       "url": "https://www.youtube.com/watch?v=iCjXFRumDgA"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "B0waew1_6CA",
-      "title": "all elite ALI!",
-      "published": "2026-12-24T20:30:37Z",
-      "url": "https://www.youtube.com/watch?v=B0waew1_6CA"
     }
   ]
 }
