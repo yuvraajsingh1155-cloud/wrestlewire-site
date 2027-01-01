@@ -2,6 +2,48 @@
   "entries": [
     {
       "promotion": "WWE",
+      "video_id": "RiWDz8XmKHw",
+      "title": "Beth Phoenix kisses and eliminates The Great Khali: 40 Greatest Royal Rumble Moments",
+      "published": "2027-01-01T17:00:04Z",
+      "url": "https://www.youtube.com/watch?v=RiWDz8XmKHw"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "7zsYwFec2Uc",
+      "title": "⏪2026: Liv Morgan celebrates defeating IYO SKY at SummerSlam",
+      "published": "2027-01-01T14:30:06Z",
+      "url": "https://www.youtube.com/watch?v=7zsYwFec2Uc"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "M3OEcsdolSs",
+      "title": "FULL MATCH: Liv Morgan vs. IYO SKY | Women’s World Title Match: SummerSlam 2026",
+      "published": "2027-01-01T14:00:39Z",
+      "url": "https://www.youtube.com/watch?v=M3OEcsdolSs"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "Z-QZjXJRT5Y",
+      "title": "FULL MATCH: Orange Cassidy vs Hangman Adam Page | AEW Fight for the Fallen 2025",
+      "published": "2027-01-01T13:00:23Z",
+      "url": "https://www.youtube.com/watch?v=Z-QZjXJRT5Y"
+    },
+    {
+      "promotion": "WWE",
+      "video_id": "zp6GmbGJVmk",
+      "title": "Debuts and returns of 2026: WWE Playlist",
+      "published": "2027-01-01T13:00:11Z",
+      "url": "https://www.youtube.com/watch?v=zp6GmbGJVmk"
+    },
+    {
+      "promotion": "AEW",
+      "video_id": "Yhf_-7g_wvM",
+      "title": "AEW Halftime Havoc at The Onion Holiday Bowl",
+      "published": "2027-01-01T02:00:11Z",
+      "url": "https://www.youtube.com/watch?v=Yhf_-7g_wvM"
+    },
+    {
+      "promotion": "WWE",
       "video_id": "fH36jL5bM0g",
       "title": "EXCLUSIVE: Bakusai will be on top: WWE Main Event highlights, Dec. 30, 2026",
       "published": "2026-12-31T20:30:08Z",
@@ -44,45 +86,10 @@
     },
     {
       "promotion": "AEW",
-      "video_id": "Yhf_-7g_wvM",
-      "title": "AEW Halftime Havoc at The Onion Holiday Bowl",
-      "published": "2026-12-31T18:14:08Z",
-      "url": "https://www.youtube.com/watch?v=Yhf_-7g_wvM"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "tzt_ZY6r1xw",
-      "title": "Kane sets The Undertaker’s casket ablaze after the Casket Match: 40 Greatest Royal Rumble Moments",
-      "published": "2026-12-31T17:00:26Z",
-      "url": "https://www.youtube.com/watch?v=tzt_ZY6r1xw"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "FnwUR91kMfE",
-      "title": "Rey Mysterio a 619 two-for-one special!",
-      "published": "2026-12-31T17:00:04Z",
-      "url": "https://www.youtube.com/watch?v=FnwUR91kMfE"
-    },
-    {
-      "promotion": "AEW",
       "video_id": "hZ7PtGP4nC4",
       "title": "The BEST of AEW New Year's Smash! 🥂",
       "published": "2026-12-31T16:00:08Z",
       "url": "https://www.youtube.com/watch?v=hZ7PtGP4nC4"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "uZEYCMhouEw",
-      "title": "⏪ 2026: When Chelsea Green defied her critics and became WWE Women’s Champion at #SummerSlam! 🫶",
-      "published": "2026-12-31T15:00:38Z",
-      "url": "https://www.youtube.com/watch?v=uZEYCMhouEw"
-    },
-    {
-      "promotion": "WWE",
-      "video_id": "QjC1V9Y7r3Y",
-      "title": "FULL MATCH: Chad Gable vs. Dragon Lee vs. Rey Mysterio | Intercontinental Title: Raw, Oct. 19, 2026",
-      "published": "2026-12-31T14:00:08Z",
-      "url": "https://www.youtube.com/watch?v=QjC1V9Y7r3Y"
     },
     {
       "promotion": "AEW",
@@ -90,13 +97,6 @@
       "title": "FULL MATCH: Rated FTR vs The Death Riders | AEW Fight for the Fallen 2025",
       "published": "2026-12-31T12:00:28Z",
       "url": "https://www.youtube.com/watch?v=RAbRdbe2fgE"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "i_acR9u9ETM",
-      "title": "This wasn’t your typical halftime show at The Onion Holiday Bowl. 🏈",
-      "published": "2026-12-30T23:41:14Z",
-      "url": "https://www.youtube.com/watch?v=i_acR9u9ETM"
     }
   ]
 }
