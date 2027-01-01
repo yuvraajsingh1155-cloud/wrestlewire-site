@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "promotion": "AEW",
+      "video_id": "kc5SaGVLLho",
+      "title": "ON THIS DAY in 2019! All Elite Wrestling (AEW) was officially announced on Being The Elite! 📱",
+      "published": "2027-01-01T19:36:56Z",
+      "url": "https://www.youtube.com/watch?v=kc5SaGVLLho"
+    },
+    {
       "promotion": "WWE",
       "video_id": "RiWDz8XmKHw",
       "title": "Beth Phoenix kisses and eliminates The Great Khali: 40 Greatest Royal Rumble Moments",
@@ -87,16 +94,9 @@
     {
       "promotion": "AEW",
       "video_id": "hZ7PtGP4nC4",
-      "title": "The BEST of AEW New Year's Smash! 🥂",
+      "title": "AEW New Year's Smash Watchparty! 🎉🥂",
       "published": "2026-12-31T16:00:08Z",
       "url": "https://www.youtube.com/watch?v=hZ7PtGP4nC4"
-    },
-    {
-      "promotion": "AEW",
-      "video_id": "RAbRdbe2fgE",
-      "title": "FULL MATCH: Rated FTR vs The Death Riders | AEW Fight for the Fallen 2025",
-      "published": "2026-12-31T12:00:28Z",
-      "url": "https://www.youtube.com/watch?v=RAbRdbe2fgE"
     }
   ]
 }
